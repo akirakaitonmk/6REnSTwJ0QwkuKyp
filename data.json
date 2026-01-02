@@ -1,0 +1,3508 @@
+{
+  "ten_de_thi": "Bộ câu hỏi trắc nghiệm tổng hợp",
+  "danh_sach_cau_hoi": [
+    {
+      "loai": 1,
+      "noi_dung": "Vị trí địa lí của Việt Nam có đặc điểm gì nổi bật ảnh hưởng đến lịch sử chống ngoại xâm?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nằm ở trung tâm châu Á, không giáp biển.",
+        "Nằm ở khu vực Đông Nam Á, là cầu nối giữa đất liền và biển.",
+        "Nằm hoàn toàn trong lục địa, được bao bọc bởi núi cao.",
+        "Nằm tách biệt ngoài khơi Thái Bình Dương."
+      ],
+      "dap_an_dung": "Nằm ở khu vực Đông Nam Á, là cầu nối giữa đất liền và biển."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Yếu tố nào sau đây được coi là nguyên nhân chủ quan quan trọng nhất dẫn đến thắng lợi của các cuộc chiến tranh bảo vệ Tổ quốc?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Sự ủng hộ của các nước láng giềng.",
+        "Địa hình hiểm trở, thuận lợi cho phòng ngự.",
+        "Lòng yêu nước và tinh thần đoàn kết toàn dân.",
+        "Vũ khí hiện đại hơn quân xâm lược."
+      ],
+      "dap_an_dung": "Lòng yêu nước và tinh thần đoàn kết toàn dân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói 'Nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã' là của nhân vật lịch sử nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Lý Thường Kiệt",
+        "Trần Hưng Đạo",
+        "Trần Thủ Độ",
+        "Trần Quốc Toản"
+      ],
+      "dap_an_dung": "Trần Hưng Đạo"
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nghệ thuật quân sự 'Tiên phát chế nhân' (chủ động tiến công để tự vệ) được Lý Thường Kiệt áp dụng trong cuộc kháng chiến nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Kháng chiến chống quân Nam Hán.",
+        "Kháng chiến chống quân Tống (1075 - 1077).",
+        "Kháng chiến chống quân Mông - Nguyên.",
+        "Kháng chiến chống quân Minh."
+      ],
+      "dap_an_dung": "Kháng chiến chống quân Tống (1075 - 1077)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng nào đã chấm dứt hoàn toàn ý chí xâm lược Đại Việt của quân Mông - Nguyên?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Chiến thắng Đông Bộ Đầu (1258).",
+        "Chiến thắng Hàm Tử - Tây Kết (1285).",
+        "Chiến thắng Chương Dương (1285).",
+        "Chiến thắng Bạch Đằng (1288)."
+      ],
+      "dap_an_dung": "Chiến thắng Bạch Đằng (1288)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Một trong những bài học kinh nghiệm quý báu rút ra từ lịch sử chống ngoại xâm của dân tộc Việt Nam là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Chỉ dựa vào sức mạnh quân sự của triều đình.",
+        "Xây dựng thế trận lòng dân, thực hiện chiến tranh nhân dân.",
+        "Luôn chủ động tấn công sang đất địch để phòng ngự.",
+        "Cầu viện sự giúp đỡ từ các cường quốc bên ngoài."
+      ],
+      "dap_an_dung": "Xây dựng thế trận lòng dân, thực hiện chiến tranh nhân dân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân chính dẫn đến sự thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh (1406 - 1407) là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quân đội nhà Hồ quá yếu kém về vũ khí.",
+        "Nhà Hồ không đoàn kết được toàn dân đánh giặc.",
+        "Tướng lĩnh nhà Hồ thiếu tài năng quân sự.",
+        "Quân Minh có sự giúp đỡ của quân Chăm-pa."
+      ],
+      "dap_an_dung": "Nhà Hồ không đoàn kết được toàn dân đánh giặc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến chống Tống thời Lý (1075 - 1077) kết thúc bằng sự kiện nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Quân Tống thua to ở trận Bạch Đằng và rút về nước.",
+        "Lý Thường Kiệt chủ động 'giảng hòa' để quân Tống rút về.",
+        "Quân Tống chiếm được Thăng Long nhưng bị bao vây.",
+        "Vua Tống bị bắt sống tại trận."
+      ],
+      "dap_an_dung": "Lý Thường Kiệt chủ động 'giảng hòa' để quân Tống rút về."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Kế sách 'Vườn không nhà trống' được quân dân nhà Trần thực hiện hiệu quả trong cuộc kháng chiến nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Chống quân Tống.",
+        "Chống quân Mông - Nguyên.",
+        "Chống quân Minh.",
+        "Chống quân Thanh."
+      ],
+      "dap_an_dung": "Chống quân Mông - Nguyên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hội nghị Diên Hồng trong cuộc kháng chiến chống Mông - Nguyên thể hiện điều gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Quyết tâm chiến đấu của tầng lớp quý tộc.",
+        "Sự đồng lòng, ý chí đoàn kết của toàn dân tộc.",
+        "Tài thao lược của các tướng lĩnh quân đội.",
+        "Sự nhượng bộ tạm thời của triều đình nhà Trần."
+      ],
+      "dap_an_dung": "Sự đồng lòng, ý chí đoàn kết của toàn dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vị tướng nào đã chỉ huy trận quyết chiến chiến lược Ngọc Hồi - Đống Đa năm 1789?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Huệ (Quang Trung).",
+        "Nguyễn Nhạc.",
+        "Nguyễn Lữ.",
+        "Trần Quang Diệu."
+      ],
+      "dap_an_dung": "Nguyễn Huệ (Quang Trung)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Đặc điểm nổi bật của nghệ thuật quân sự trong chiến thắng Ngọc Hồi - Đống Đa là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Đánh lâu dài, làm tiêu hao sinh lực địch.",
+        "Thần tốc, táo bạo, bất ngờ.",
+        "Phòng ngự chặt, phản công nhanh.",
+        "Vườn không nhà trống."
+      ],
+      "dap_an_dung": "Thần tốc, táo bạo, bất ngờ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến tranh bảo vệ Tổ quốc có vai trò gì đối với sự phát triển của lịch sử dân tộc Việt Nam?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Làm gián đoạn hoàn toàn quá trình phát triển kinh tế.",
+        "Giữ gìn độc lập chủ quyền, tạo điều kiện xây dựng đất nước.",
+        "Mở rộng lãnh thổ sang các nước láng giềng.",
+        "Làm thay đổi hoàn toàn cơ cấu dân cư."
+      ],
+      "dap_an_dung": "Giữ gìn độc lập chủ quyền, tạo điều kiện xây dựng đất nước."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tác phẩm nào được xem là 'Bản tuyên ngôn độc lập đầu tiên' của nước ta, ra đời trong cuộc kháng chiến chống Tống?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Hịch tướng sĩ.",
+        "Bình Ngô đại cáo.",
+        "Nam quốc sơn hà.",
+        "Bạch Đằng giang phú."
+      ],
+      "dap_an_dung": "Nam quốc sơn hà."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong kháng chiến chống quân Mông - Nguyên lần thứ hai (1285), Trần Quốc Tuấn đã soạn thảo văn bản nào để khích lệ tinh thần quân đội?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nam quốc sơn hà.",
+        "Dụ chư tì tướng hịch văn (Hịch tướng sĩ).",
+        "Phú sông Bạch Đằng.",
+        "Đại cáo bình Ngô."
+      ],
+      "dap_an_dung": "Dụ chư tì tướng hịch văn (Hịch tướng sĩ)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Rạch Gầm - Xoài Mút (1785) của quân Tây Sơn đã đánh bại quân xâm lược nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Quân Thanh.",
+        "Quân Xiêm.",
+        "Quân Minh.",
+        "Quân Mông - Nguyên."
+      ],
+      "dap_an_dung": "Quân Xiêm."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm khác biệt cơ bản về nguyên nhân thắng lợi của cuộc kháng chiến chống Tống (thời Lý) so với kháng chiến chống Mông - Nguyên (thời Trần) là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Vai trò của nhân dân.",
+        "Sự lãnh đạo của triều đình.",
+        "Nghệ thuật 'Tiên phát chế nhân' và kết thúc bằng giảng hòa.",
+        "Sử dụng kế sách 'Vườn không nhà trống'."
+      ],
+      "dap_an_dung": "Nghệ thuật 'Tiên phát chế nhân' và kết thúc bằng giảng hòa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao các triều đại phong kiến phương Bắc thường xuyên xâm lược nước ta?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Do nước ta có tài nguyên thiên nhiên phong phú và vị trí địa chiến lược quan trọng.",
+        "Do nước ta thường xuyên khiêu khích biên giới.",
+        "Do dân số nước ta đông, là nguồn nhân lực lớn.",
+        "Do địa hình nước ta bằng phẳng dễ tấn công."
+      ],
+      "dap_an_dung": "Do nước ta có tài nguyên thiên nhiên phong phú và vị trí địa chiến lược quan trọng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu thơ 'Nướng dân đen trên ngọn lửa hung tàn / Vùi con đỏ xuống dưới hầm tai vạ' phản ánh tội ác của giặc nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Giặc Minh.",
+        "Giặc Tống.",
+        "Giặc Thanh.",
+        "Giặc Xiêm."
+      ],
+      "dap_an_dung": "Giặc Minh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Thắng lợi của các cuộc chiến tranh bảo vệ Tổ quốc có ý nghĩa quốc tế như thế nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Góp phần làm suy yếu các đế chế xâm lược, cổ vũ phong trào độc lập dân tộc.",
+        "Giúp nước ta trở thành một cường quốc quân sự thế giới.",
+        "Mở rộng ảnh hưởng văn hóa Việt Nam ra toàn cầu.",
+        "Chấm dứt hoàn toàn chế độ phong kiến trên thế giới."
+      ],
+      "dap_an_dung": "Góp phần làm suy yếu các đế chế xâm lược, cổ vũ phong trào độc lập dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người chỉ huy trận chiến trên sông Như Nguyệt, đánh bại quân Tống?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Lê Hoàn.",
+        "Lý Thường Kiệt.",
+        "Lý Công Uẩn.",
+        "Trần Hưng Đạo."
+      ],
+      "dap_an_dung": "Lý Thường Kiệt."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Bạch Đằng năm 938 của Ngô Quyền có ý nghĩa lịch sử gì quan trọng?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Mở ra thời kỳ Bắc thuộc.",
+        "Chấm dứt hơn 1000 năm Bắc thuộc, mở ra kỷ nguyên độc lập, tự chủ.",
+        "Đánh dấu sự sụp đổ của nhà Nam Hán.",
+        "Mở đầu cho các cuộc chiến tranh nông dân."
+      ],
+      "dap_an_dung": "Chấm dứt hơn 1000 năm Bắc thuộc, mở ra kỷ nguyên độc lập, tự chủ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong cuộc kháng chiến chống quân Thanh (1789), vua Quang Trung đã tuyên bố mục tiêu gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đánh cho để dài tóc, đánh cho để đen răng.",
+        "Đánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
+        "Cả A và B đều đúng.",
+        "Chỉ cần đánh đuổi quân Thanh về nước là đủ."
+      ],
+      "dap_an_dung": "Cả A và B đều đúng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân khách quan nào dẫn đến thắng lợi của cuộc kháng chiến chống Mông - Nguyên?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Quân Mông - Nguyên không quen thủy thổ, dễ bị bệnh tật.",
+        "Nội bộ quân Mông - Nguyên mâu thuẫn sâu sắc.",
+        "Quân Mông - Nguyên phải chia quân đánh nhiều nước khác.",
+        "Sự giúp đỡ của nhà Tống."
+      ],
+      "dap_an_dung": "Quân Mông - Nguyên không quen thủy thổ, dễ bị bệnh tật."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tư tưởng xuyên suốt trong các cuộc chiến tranh bảo vệ Tổ quốc của cha ông ta là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Lấy ít địch nhiều, lấy yếu chống mạnh, chí nhân thay cường bạo.",
+        "Dùng sức mạnh áp đảo để tiêu diệt địch ngay từ đầu.",
+        "Dựa vào viện trợ nước ngoài để chiến đấu.",
+        "Chủ yếu dùng đàm phán thương lượng để tránh chiến tranh."
+      ],
+      "dap_an_dung": "Lấy ít địch nhiều, lấy yếu chống mạnh, chí nhân thay cường bạo."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đọc đoạn tư liệu sau về cuộc kháng chiến chống Tống (1075-1077): 'Lý Thường Kiệt chủ trương: Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn thế mạnh của giặc. Ông đã huy động quân đội tấn công vào các căn cứ tập kết quân lương, khí giới của nhà Tống ở Ung Châu, Khâm Châu, Liêm Châu...'",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là tư tưởng quân sự thụ động, chờ giặc đến mới đánh.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chủ trương của Lý Thường Kiệt thể hiện tư tưởng 'Tiên phát chế nhân'.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Mục đích cuộc tấn công là để xâm lược đất đai của nhà Tống.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Cuộc tấn công này nhằm phá hủy cơ sở vật chất chuẩn bị xâm lược của địch.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về cuộc kháng chiến chống quân Mông - Nguyên: 'Vua tôi nhà Trần đã thực hiện kế sách 'Thanh dã' (Vườn không nhà trống), sơ tán dân chúng, cất giấu lương thảo, để lại những thành trống, nhà không. Quân giặc đi đến đâu cũng không cướp được lương thực, không bắt được dân phu...'",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Kế sách 'Vườn không nhà trống' nhằm triệt nguồn hậu cần tại chỗ của địch.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Kế sách này cho thấy sự sợ hãi, trốn chạy của quân dân nhà Trần.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chiến thuật này gây khó khăn lớn cho quân Mông - Nguyên vốn giỏi đánh nhanh thắng nhanh.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đây là kế sách duy nhất được sử dụng trong cả 3 lần kháng chiến.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về chiến thắng Bạch Đằng năm 938: 'Ngô Quyền nghe tin Hoằng Tháo sắp đến, bảo các tướng tá rằng: Hoằng Tháo là đứa trẻ khờ dại, đem quân từ xa đến, quân lính còn mỏi mệt... Ta đem sức nhàn đánh quân mỏi mệt, tất phá được... Nhưng bọn chúng có lợi ở chiến thuyền, ta không phòng bị trước thì thế được thua chưa biết ra sao. Nếu sai người đem cọc lớn vạt nhọn đầu bịt sắt đóng ngầm ở trước cửa biển...'",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Ngô Quyền đánh giá thấp sức mạnh thủy quân của Nam Hán.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Trận địa cọc ngầm là yếu tố quyết định để phá thế mạnh tàu chiến của địch.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ngô Quyền chủ trương đánh địch khi chúng vừa mới đến, còn chưa ổn định đội hình.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Trận chiến này diễn ra trên sông Như Nguyệt.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Nhận xét về nguyên nhân thắng lợi của cuộc kháng chiến chống quân Thanh (1789): 'Tuy là một cuộc hành quân thần tốc chưa từng có trong lịch sử, nhưng quân Tây Sơn đi đến đâu cũng được nhân dân ủng hộ lương thực, thực phẩm và tham gia gia nhập nghĩa quân. Sự đồng lòng của nhân dân Bắc Hà là yếu tố then chốt.'",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Cuộc hành quân thần tốc của vua Quang Trung là yếu tố khách quan.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Phong trào Tây Sơn nhận được sự ủng hộ rộng rãi của quần chúng nhân dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhân dân Bắc Hà phản đối quân Tây Sơn vì vẫn nhớ ơn vua Lê.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chiến tranh nhân dân là đặc điểm nổi bật trong nghệ thuật quân sự Tây Sơn.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Người trực tiếp chỉ huy cuộc kháng chiến chống quân Tống xâm lược năm 981 là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đinh Bộ Lĩnh.",
+        "Lê Hoàn.",
+        "Lý Thường Kiệt.",
+        "Trần Hưng Đạo."
+      ],
+      "dap_an_dung": "Lê Hoàn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói nổi tiếng: 'Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo' là của nhân vật nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trần Hưng Đạo.",
+        "Trần Thủ Độ.",
+        "Trần Quốc Tuấn.",
+        "Trần Quang Khải."
+      ],
+      "dap_an_dung": "Trần Thủ Độ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Địa danh nào gắn liền với chiến thắng vang dội của quân dân nhà Trần trong cuộc kháng chiến chống quân Mông - Nguyên lần thứ ba (1288)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chi Lăng - Xương Giang.",
+        "Rạch Gầm - Xoài Mút.",
+        "Sông Bạch Đằng.",
+        "Ngọc Hồi - Đống Đa."
+      ],
+      "dap_an_dung": "Sông Bạch Đằng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong cuộc kháng chiến chống quân Thanh (1789), quân Tây Sơn đã xây dựng phòng tuyến chủ yếu ở đâu trước khi phản công?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Sông Như Nguyệt.",
+        "Tam Điệp - Biện Sơn.",
+        "Sông Bạch Đằng.",
+        "Thành Nghệ An."
+      ],
+      "dap_an_dung": "Tam Điệp - Biện Sơn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hai câu thơ: 'Chương Dương cướp giáo giặc / Hàm Tử bắt quân thù' nhắc đến những chiến thắng trong cuộc kháng chiến nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chống Tống thời Lý.",
+        "Chống Mông - Nguyên.",
+        "Chống Minh.",
+        "Chống Thanh."
+      ],
+      "dap_an_dung": "Chống Mông - Nguyên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vì sao cuộc kháng chiến chống quân xâm lược Minh của nhà Hồ (1406 - 1407) nhanh chóng thất bại?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Do quân Minh quá mạnh, có súng thần công.",
+        "Do nhà Hồ không có tướng tài.",
+        "Do đường lối kháng chiến sai lầm, không dựa vào dân.",
+        "Do địa hình không thuận lợi cho phòng ngự."
+      ],
+      "dap_an_dung": "Do đường lối kháng chiến sai lầm, không dựa vào dân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thuật 'Vận động chiến', đánh nhanh thắng nhanh là đặc trưng nổi bật của cuộc kháng chiến nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Kháng chiến chống Tống (Lý).",
+        "Kháng chiến chống Mông - Nguyên (Trần).",
+        "Kháng chiến chống quân Thanh (Quang Trung).",
+        "Kháng chiến chống quân Minh (Hồ)."
+      ],
+      "dap_an_dung": "Kháng chiến chống quân Thanh (Quang Trung)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào đánh dấu thắng lợi hoàn toàn của cuộc kháng chiến chống quân Xiêm (1785)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trận Ngọc Hồi - Đống Đa.",
+        "Trận Rạch Gầm - Xoài Mút.",
+        "Trận Bạch Đằng.",
+        "Trận Chi Lăng."
+      ],
+      "dap_an_dung": "Trận Rạch Gầm - Xoài Mút."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong lời dụ tướng sĩ trước khi tiến quân ra Bắc đánh quân Thanh, vua Quang Trung đã khẳng định mục tiêu gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đánh để mở rộng lãnh thổ.",
+        "Đánh để bảo tồn phong tục, tập quán, chủ quyền dân tộc.",
+        "Đánh để trả thù cho nhà Lê.",
+        "Đánh để tranh giành quyền lực với chúa Trịnh."
+      ],
+      "dap_an_dung": "Đánh để bảo tồn phong tục, tập quán, chủ quyền dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói 'Ta thà làm ma nước Nam chứ không thèm làm vương đất Bắc' thể hiện khí phách của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trần Hưng Đạo.",
+        "Trần Bình Trọng.",
+        "Trần Quốc Toản.",
+        "Yết Kiêu."
+      ],
+      "dap_an_dung": "Trần Bình Trọng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hội nghị Bình Than (1282) trong cuộc kháng chiến chống Mông - Nguyên được triệu tập với thành phần chủ yếu là ai?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Các bô lão trong cả nước.",
+        "Vương hầu, quý tộc và các tướng lĩnh cao cấp.",
+        "Toàn thể nhân dân.",
+        "Sứ giả các nước láng giềng."
+      ],
+      "dap_an_dung": "Vương hầu, quý tộc và các tướng lĩnh cao cấp."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Một trong những nguyên nhân khách quan dẫn đến thắng lợi của các cuộc chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Sự chỉ huy tài tình của các tướng lĩnh.",
+        "Lòng yêu nước nồng nàn của nhân dân.",
+        "Quân giặc gặp khó khăn về địa hình, khí hậu và mâu thuẫn nội bộ.",
+        "Truyền thống quân sự độc đáo của dân tộc."
+      ],
+      "dap_an_dung": "Quân giặc gặp khó khăn về địa hình, khí hậu và mâu thuẫn nội bộ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nghệ thuật quân sự 'Lấy ít địch nhiều, lấy yếu chống mạnh' được vận dụng sáng tạo nhất trong cuộc kháng chiến nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Kháng chiến chống Tống (Lý).",
+        "Kháng chiến chống Mông - Nguyên (Trần).",
+        "Kháng chiến chống Thanh (Tây Sơn).",
+        "Kháng chiến chống Nam Hán (Ngô Quyền)."
+      ],
+      "dap_an_dung": "Kháng chiến chống Mông - Nguyên (Trần)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trận quyết chiến lược nào đã đập tan ý đồ xâm lược của quân Tống năm 1077?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trận Bạch Đằng.",
+        "Trận Như Nguyệt.",
+        "Trận Chi Lăng.",
+        "Trận Tây Kết."
+      ],
+      "dap_an_dung": "Trận Như Nguyệt."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chữ 'Sát Thát' (giết giặc Mông Cổ) được quân sĩ nhà Trần thích lên cánh tay thể hiện điều gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Sự căm thù giặc và quyết tâm chiến đấu hy sinh.",
+        "Sự bắt buộc của triều đình đối với binh lính.",
+        "Một nghi thức tôn giáo thời Trần.",
+        "Dấu hiệu để phân biệt quân triều đình và quân địa phương."
+      ],
+      "dap_an_dung": "Sự căm thù giặc và quyết tâm chiến đấu hy sinh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Việc Lý Thường Kiệt chủ động kết thúc chiến tranh bằng cách 'giảng hòa' thể hiện tư tưởng gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Sợ hãi trước sức mạnh của kẻ thù.",
+        "Nhân đạo, hòa hiếu, giữ gìn mối bang giao để đảm bảo hòa bình lâu dài.",
+        "Bất lực vì không thể tiêu diệt hoàn toàn quân địch.",
+        "Muốn bảo toàn lực lượng để tấn công lần sau."
+      ],
+      "dap_an_dung": "Nhân đạo, hòa hiếu, giữ gìn mối bang giao để đảm bảo hòa bình lâu dài."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tướng giặc nào đã chui vào ống đồng bắt quân lính khiêng chạy trốn trong trận Ngọc Hồi - Đống Đa?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Tôn Sĩ Nghị.",
+        "Sầm Nghi Đống.",
+        "Hứa Thế Hanh.",
+        "Ô Mã Nhi."
+      ],
+      "dap_an_dung": "Sầm Nghi Đống."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người đã có công lớn trong việc tổ chức kháng chiến chống Tống thắng lợi năm 981?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Dương Vân Nga.",
+        "Lê Hoàn.",
+        "Phạm Cự Lượng.",
+        "Đinh Toàn."
+      ],
+      "dap_an_dung": "Lê Hoàn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm độc đáo trong cách đánh giặc của Ngô Quyền (938), Lê Hoàn (981) và Trần Hưng Đạo (1288) trên sông Bạch Đằng là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Dùng hỏa công đốt thuyền giặc.",
+        "Sử dụng trận địa cọc ngầm kết hợp quy luật thủy triều.",
+        "Chặn đầu và khóa đuôi thuyền giặc.",
+        "Dùng thuyền nhỏ quấy rối."
+      ],
+      "dap_an_dung": "Sử dụng trận địa cọc ngầm kết hợp quy luật thủy triều."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến chống quân xâm lược nào được ví như 'lấy trứng chọi đá' nhưng cuối cùng thắng lợi vẻ vang?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Chống Tống (Lý).",
+        "Chống Mông - Nguyên (Trần).",
+        "Chống Xiêm (Tây Sơn).",
+        "Chống Minh (Hồ)."
+      ],
+      "dap_an_dung": "Chống Mông - Nguyên (Trần)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Triều đại nào đã để lại bài học đắt giá: 'Vua quan không đoàn kết, lòng dân ly tán thì kháng chiến thất bại'?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Nhà Lý.",
+        "Nhà Trần.",
+        "Nhà Hồ.",
+        "Nhà Lê Sơ."
+      ],
+      "dap_an_dung": "Nhà Hồ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Danh tướng nào đã góp phần quan trọng đánh tan quân Mông - Nguyên, nổi tiếng với đội quân 'Gia nô'?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trần Khánh Dư.",
+        "Trần Quốc Toản.",
+        "Yết Kiêu.",
+        "Phạm Ngũ Lão."
+      ],
+      "dap_an_dung": "Trần Khánh Dư."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ý nghĩa to lớn nhất của các cuộc chiến tranh bảo vệ Tổ quốc là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Chứng minh sức mạnh quân sự vượt trội của Đại Việt.",
+        "Bảo vệ vững chắc nền độc lập, chủ quyền và toàn vẹn lãnh thổ.",
+        "Mở rộng quan hệ ngoại giao với các nước láng giềng.",
+        "Thúc đẩy kinh tế hàng hóa phát triển."
+      ],
+      "dap_an_dung": "Bảo vệ vững chắc nền độc lập, chủ quyền và toàn vẹn lãnh thổ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong kháng chiến chống quân Thanh, Ngô Thì Nhậm đã có chủ trương đúng đắn gì giúp quân Tây Sơn bảo toàn lực lượng?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quyết chiến tại Thăng Long.",
+        "Rút quân về phòng tuyến Tam Điệp - Biện Sơn.",
+        "Rút quân vào Phú Xuân.",
+        "Cầu viện nhà Thanh."
+      ],
+      "dap_an_dung": "Rút quân về phòng tuyến Tam Điệp - Biện Sơn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Rạch Gầm - Xoài Mút (1785) có ý nghĩa như thế nào đối với quân Xiêm?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Khiến quân Xiêm phải cắt đất cầu hòa.",
+        "Khiến quân Xiêm 'sợ quân Tây Sơn như sợ cọp', không dám xâm lược nữa.",
+        "Tiêu diệt hoàn toàn lực lượng quân Xiêm.",
+        "Mở đường cho quân Tây Sơn tiến sang đất Xiêm."
+      ],
+      "dap_an_dung": "Khiến quân Xiêm 'sợ quân Tây Sơn như sợ cọp', không dám xâm lược nữa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sức mạnh của 'Hào khí Đông A' được phát huy cao độ trong thời kỳ nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Thời Lý.",
+        "Thời Trần.",
+        "Thời Lê Sơ.",
+        "Thời Nguyễn."
+      ],
+      "dap_an_dung": "Thời Trần."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong lịch sử chống ngoại xâm, ai là người được suy tôn là 'Bình Định Vương'?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Lê Lợi.",
+        "Nguyễn Huệ.",
+        "Lý Bí.",
+        "Mai Thúc Loan."
+      ],
+      "dap_an_dung": "Lê Lợi."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Yếu tố nào KHÔNG PHẢI là nguyên nhân thắng lợi của cuộc kháng chiến chống Tống thời Lý?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Tinh thần đoàn kết quân dân.",
+        "Sự lãnh đạo tài tình của Lý Thường Kiệt.",
+        "Sự giúp đỡ của quân đội nhà Trần.",
+        "Nghệ thuật quân sự chủ động, độc đáo."
+      ],
+      "dap_an_dung": "Sự giúp đỡ của quân đội nhà Trần."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Căn cứ địa chính của phong trào Tây Sơn trong giai đoạn đầu là ở đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Tây Sơn thượng đạo (Gia Lai).",
+        "Phú Xuân (Huế).",
+        "Quy Nhơn (Bình Định).",
+        "Thăng Long (Hà Nội)."
+      ],
+      "dap_an_dung": "Tây Sơn thượng đạo (Gia Lai)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu thơ 'Đánh cho để dài tóc / Đánh cho để đen răng' của Quang Trung mang ý nghĩa gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quyết tâm bảo vệ phong tục, tập quán văn hóa của dân tộc.",
+        "Quy định về trang phục của quân đội Tây Sơn.",
+        "Chính sách đồng hóa của nhà Tây Sơn.",
+        "Luật lệ bắt buộc đối với tù binh."
+      ],
+      "dap_an_dung": "Quyết tâm bảo vệ phong tục, tập quán văn hóa của dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến nào sau đây KHÔNG thuộc giai đoạn phong kiến độc lập?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Kháng chiến chống Tống (981).",
+        "Kháng chiến chống quân Nam Hán (938).",
+        "Kháng chiến chống Mông - Nguyên (1258-1288).",
+        "Kháng chiến chống Thanh (1789)."
+      ],
+      "dap_an_dung": "Kháng chiến chống quân Nam Hán (938)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vai trò của Lê Hoàn trong kháng chiến chống Tống (981) có điểm gì tương đồng với Lý Thường Kiệt (1075-1077)?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Đều lên ngôi vua để lãnh đạo kháng chiến.",
+        "Đều là người trực tiếp chỉ huy và tiêu diệt quân địch trên sông Bạch Đằng (hoặc Như Nguyệt).",
+        "Đều sử dụng kế sách 'Vườn không nhà trống'.",
+        "Đều kết thúc chiến tranh bằng giảng hòa."
+      ],
+      "dap_an_dung": "Đều là người trực tiếp chỉ huy và tiêu diệt quân địch trên sông Bạch Đằng (hoặc Như Nguyệt)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng nào của quân Tây Sơn diễn ra vào dịp Tết Kỷ Dậu 1789?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Rạch Gầm - Xoài Mút.",
+        "Ngọc Hồi - Đống Đa.",
+        "Chi Lăng - Xương Giang.",
+        "Bạch Đằng."
+      ],
+      "dap_an_dung": "Ngọc Hồi - Đống Đa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tác phẩm 'Hịch tướng sĩ' được Trần Quốc Tuấn viết ra nhằm mục đích gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Kêu gọi nhân dân đóng góp lương thực.",
+        "Khích lệ tinh thần chiến đấu, lòng yêu nước của tướng sĩ.",
+        "Tuyên bố độc lập với quân Nguyên.",
+        "Dụ hàng quân địch."
+      ],
+      "dap_an_dung": "Khích lệ tinh thần chiến đấu, lòng yêu nước của tướng sĩ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Bài học 'Dựng nước đi đôi với giữ nước' được cha ông ta đúc kết từ thực tiễn nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Từ các cuộc chiến tranh xâm lược nước khác.",
+        "Từ nhu cầu trị thủy làm nông nghiệp.",
+        "Từ lịch sử thường xuyên bị các thế lực ngoại bang dòm ngó, xâm lược.",
+        "Từ quan hệ buôn bán với phương Tây."
+      ],
+      "dap_an_dung": "Từ lịch sử thường xuyên bị các thế lực ngoại bang dòm ngó, xâm lược."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao nói cuộc kháng chiến chống Mông - Nguyên là một trong những trang sử hào hùng nhất?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Vì đã đánh bại đội quân xâm lược mạnh nhất thế giới lúc bấy giờ.",
+        "Vì có sự tham gia của quân đội nước ngoài.",
+        "Vì diện tích chiến trường rộng lớn nhất.",
+        "Vì thời gian chiến tranh kéo dài nhất."
+      ],
+      "dap_an_dung": "Vì đã đánh bại đội quân xâm lược mạnh nhất thế giới lúc bấy giờ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu ca dao 'Nực cười châu chấu đá xe / Tưởng rằng chấu ngã ai dè xe nghiêng' nói về cuộc kháng chiến nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Kháng chiến chống Pháp.",
+        "Kháng chiến chống Mỹ.",
+        "Kháng chiến chống Mông - Nguyên.",
+        "Kháng chiến chống Tống."
+      ],
+      "dap_an_dung": "Kháng chiến chống Mông - Nguyên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tướng Trần Khánh Dư đã chặn đánh đoàn thuyền lương của Trương Văn Hổ ở đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Vân Đồn.",
+        "Bạch Đằng.",
+        "Lục Đầu Giang.",
+        "Vạn Kiếp."
+      ],
+      "dap_an_dung": "Vân Đồn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chính sách đối ngoại mềm dẻo của cha ông ta sau mỗi cuộc kháng chiến thắng lợi thường là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Tiếp tục tấn công sang đất địch.",
+        "Cắt đứt mọi quan hệ ngoại giao.",
+        "Chấp nhận triều cống (trên danh nghĩa) để giữ hòa hiếu.",
+        "Yêu cầu địch bồi thường chiến phí."
+      ],
+      "dap_an_dung": "Chấp nhận triều cống (trên danh nghĩa) để giữ hòa hiếu."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đánh giá về nghệ thuật quân sự của Lý Thường Kiệt trong cuộc kháng chiến chống Tống (1075-1077):",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Chủ động tiến công để tự vệ (Tiên phát chế nhân).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Xây dựng phòng tuyến kiên cố trên sông Như Nguyệt để chặn giặc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chỉ sử dụng chiến tranh du kích, tránh đối đầu trực diện.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Kết thúc chiến tranh bằng biện pháp ngoại giao mềm dẻo.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về nguyên nhân thắng lợi của cuộc kháng chiến chống Mông - Nguyên:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Nhà Trần có đội quân chủ lực đông đảo hơn quân Nguyên.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Sự đoàn kết, đồng lòng của vua tôi, tướng sĩ và nhân dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tài năng thao lược của các danh tướng như Trần Hưng Đạo, Trần Quang Khải.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Quân Nguyên chủ động rút lui do không muốn xâm lược nữa.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Nhận định về cuộc kháng chiến chống quân Xiêm (1785):",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là cuộc kháng chiến chống ngoại xâm bảo vệ độc lập dân tộc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nguyễn Huệ đã chọn đoạn sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa quyết chiến.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Trận chiến diễn ra trong nhiều tháng mới kết thúc.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chiến thắng này đã đập tan âm mưu xâm lược của quân Xiêm.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về vai trò của nhân dân trong các cuộc chiến tranh bảo vệ Tổ quốc:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Nhân dân là lực lượng hậu cần, đóng góp lương thực nuôi quân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhân dân trực tiếp tham gia chiến đấu khi cần thiết (dân binh, thổ binh).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chiến tranh chỉ là việc của quân đội triều đình, nhân dân không liên quan.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Thế trận lòng dân là nền tảng của chiến tranh nhân dân.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "So sánh cuộc kháng chiến chống Tống thời Lý và chống Mông - Nguyên thời Trần:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Cả hai đều phải đối đầu với những đế chế hùng mạnh nhất thời đại.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Thời Lý chủ yếu đánh trận địa (phòng tuyến), thời Trần giỏi đánh vận động, du kích.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Thời Trần có tư tưởng tấn công sang đất địch (Tiên phát chế nhân) như thời Lý.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Cả hai đều kết thúc bằng những trận thủy chiến vang dội.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về ý nghĩa của chiến thắng Ngọc Hồi - Đống Đa (1789):",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Chấm dứt sự tồn tại của triều đại nhà Lê và chúa Trịnh.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Bảo vệ vững chắc nền độc lập dân tộc trước quân Thanh.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Thể hiện sức mạnh thần tốc, táo bạo của quân đội Tây Sơn.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Mở ra thời kỳ Bắc thuộc lần thứ 4.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về thất bại của nhà Hồ trước quân Minh:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Hồ Quý Ly không chuẩn bị gì cho cuộc kháng chiến.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Nhà Hồ đã xây dựng thành lũy kiên cố và chế tạo súng thần cơ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chính sách cải cách của nhà Hồ chưa được lòng dân, gây chia rẽ nội bộ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Thất bại chứng tỏ vũ khí hiện đại không quyết định tất cả.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về bài học kinh nghiệm dựng nước và giữ nước:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Luôn phải cảnh giác, không được chủ quan trước âm mưu của ngoại bang.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Củng cố khối đại đoàn kết toàn dân tộc là yếu tố sống còn.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chỉ cần phát triển kinh tế, không cần đầu tư cho quốc phòng.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng nào của quân dân nhà Trần đã kết thúc thắng lợi cuộc kháng chiến chống quân Mông - Nguyên lần thứ hai (1285)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đông Bộ Đầu.",
+        "Vạn Kiếp.",
+        "Chương Dương, Hàm Tử, Tây Kết.",
+        "Bạch Đằng."
+      ],
+      "dap_an_dung": "Chương Dương, Hàm Tử, Tây Kết."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Địa danh nào là nơi quân Tây Sơn tập kết để tuyển thêm quân trước khi tiến ra Bắc đánh quân Thanh?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Phú Xuân (Huế).",
+        "Nghệ An.",
+        "Tam Điệp.",
+        "Thăng Long."
+      ],
+      "dap_an_dung": "Nghệ An."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào mở đầu cuộc kháng chiến chống quân Tống của nhà Lý (1075 - 1077)?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quân Tống vượt biên giới tấn công Đại Việt.",
+        "Lý Thường Kiệt đem quân tấn công sang đất Tống (Ung Châu, Khâm Châu, Liêm Châu).",
+        "Lý Thường Kiệt xây dựng phòng tuyến sông Như Nguyệt.",
+        "Lý Thường Kiệt đọc bài thơ Nam quốc sơn hà."
+      ],
+      "dap_an_dung": "Lý Thường Kiệt đem quân tấn công sang đất Tống (Ung Châu, Khâm Châu, Liêm Châu)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người đã đưa ra lời khuyên 'Khoan thư sức dân để làm kế sâu rễ bền gốc'?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trần Hưng Đạo.",
+        "Lý Thường Kiệt.",
+        "Nguyễn Trãi.",
+        "Hồ Quý Ly."
+      ],
+      "dap_an_dung": "Trần Hưng Đạo."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến chống quân xâm lược nào có thời gian diễn ra nhanh nhất trong lịch sử (chỉ trong vòng khoảng 5 ngày)?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Chống Tống (1075-1077).",
+        "Chống Mông - Nguyên lần 1 (1258).",
+        "Chống quân Thanh (1789).",
+        "Chống quân Xiêm (1785)."
+      ],
+      "dap_an_dung": "Chống quân Thanh (1789)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tác dụng lớn nhất của phòng tuyến sông Như Nguyệt trong kháng chiến chống Tống là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Tiêu diệt hoàn toàn thủy quân địch.",
+        "Chặn đứng bước tiến của quân Tống vào Thăng Long, làm địch lúng túng, bị động.",
+        "Là nơi tập kết lương thảo của quân đội nhà Lý.",
+        "Là nơi giam giữ tù binh."
+      ],
+      "dap_an_dung": "Chặn đứng bước tiến của quân Tống vào Thăng Long, làm địch lúng túng, bị động."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân sâu xa khiến nhà Hồ thất bại trong cuộc kháng chiến chống Minh là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Thiếu vũ khí hiện đại.",
+        "Không có thành lũy kiên cố.",
+        "Đường lối kháng chiến sai lầm, mất lòng dân.",
+        "Quân Minh quá đông và mạnh."
+      ],
+      "dap_an_dung": "Đường lối kháng chiến sai lầm, mất lòng dân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hai danh tướng Yết Kiêu và Dã Tượng có công lớn trong cuộc kháng chiến nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Kháng chiến chống Tống.",
+        "Kháng chiến chống Mông - Nguyên.",
+        "Kháng chiến chống Minh.",
+        "Kháng chiến chống Thanh."
+      ],
+      "dap_an_dung": "Kháng chiến chống Mông - Nguyên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thuật 'Công tâm' (đánh vào lòng người) được vận dụng xuất sắc trong thời kỳ nào?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Thời Lý (Lý Thường Kiệt).",
+        "Thời Trần (Trần Hưng Đạo).",
+        "Thời Lê Sơ (Nguyễn Trãi - Lê Lợi).",
+        "Thời Tây Sơn (Quang Trung)."
+      ],
+      "dap_an_dung": "Thời Lê Sơ (Nguyễn Trãi - Lê Lợi)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm giống nhau trong nghệ thuật quân sự của cuộc kháng chiến chống Tống (Lý) và chống Thanh (Tây Sơn) là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Đều thực hiện chiến thuật 'Vườn không nhà trống'.",
+        "Đều chủ động tiến công để giành thắng lợi quyết định.",
+        "Đều kết thúc chiến tranh bằng giảng hòa.",
+        "Đều kéo dài cuộc chiến để làm tiêu hao sinh lực địch."
+      ],
+      "dap_an_dung": "Đều chủ động tiến công để giành thắng lợi quyết định."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong kháng chiến chống Mông - Nguyên, các vương hầu nhà Trần đã chủ động làm gì để đóng góp cho cuộc chiến?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Tự tổ chức quân đội riêng (điền trang, thái ấp) để tham gia đánh giặc.",
+        "Nộp tiền vàng cho triều đình để mua chuộc giặc.",
+        "Đưa gia đình đi sơ tán ra nước ngoài.",
+        "Nhường ngôi vua cho người tài giỏi hơn."
+      ],
+      "dap_an_dung": "Tự tổ chức quân đội riêng (điền trang, thái ấp) để tham gia đánh giặc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người chỉ huy trận Rạch Gầm - Xoài Mút năm 1785?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Huệ.",
+        "Nguyễn Nhạc.",
+        "Nguyễn Lữ.",
+        "Bùi Thị Xuân."
+      ],
+      "dap_an_dung": "Nguyễn Huệ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Đâu là yếu tố 'thiên thời' trong chiến thắng Bạch Đằng năm 938 và 1288?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Gió mùa Đông Bắc.",
+        "Chế độ thủy triều lên xuống.",
+        "Mưa lớn kéo dài.",
+        "Nắng nóng gay gắt."
+      ],
+      "dap_an_dung": "Chế độ thủy triều lên xuống."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện Vua Trần Thánh Tông mời các bô lão về dự Hội nghị Diên Hồng chứng tỏ điều gì về nhà Trần?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Nhà nước phong kiến dân chủ, trọng dân, tin dân.",
+        "Triều đình yếu kém, phải dựa vào người già.",
+        "Triều đình muốn trốn tránh trách nhiệm.",
+        "Đây chỉ là một hình thức mị dân."
+      ],
+      "dap_an_dung": "Nhà nước phong kiến dân chủ, trọng dân, tin dân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Thất bại của An Dương Vương trước Triệu Đà để lại bài học gì về việc giữ nước?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Phải có vũ khí tốt như nỏ thần.",
+        "Không được chủ quan, mất cảnh giác trước kẻ thù.",
+        "Phải xây thành Cổ Loa kiên cố hơn.",
+        "Không nên tin tưởng vào con cái."
+      ],
+      "dap_an_dung": "Không được chủ quan, mất cảnh giác trước kẻ thù."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vị vua nào của nhà Trần đã trực tiếp lãnh đạo cả 3 cuộc kháng chiến chống quân Mông - Nguyên (trên danh nghĩa Thái thượng hoàng ở các lần sau)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trần Thái Tông.",
+        "Trần Thánh Tông.",
+        "Trần Nhân Tông.",
+        "Cả 3 vua trên đều tham gia (tùy giai đoạn)."
+      ],
+      "dap_an_dung": "Cả 3 vua trên đều tham gia (tùy giai đoạn)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao quân đội nhà Trần được gọi là 'Quân đội phụ tử'?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Vì cha và con cùng tham gia quân đội.",
+        "Vì quan hệ giữa tướng và lính gắn bó, thương yêu nhau như cha con.",
+        "Vì quân đội được thừa kế theo huyết thống.",
+        "Vì quân đội chỉ tuyển chọn nam giới."
+      ],
+      "dap_an_dung": "Vì quan hệ giữa tướng và lính gắn bó, thương yêu nhau như cha con."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong cuộc kháng chiến chống Tống (1075 - 1077), Lý Thường Kiệt đã sử dụng biện pháp chiến tranh tâm lý nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Cho người giả làm thần đọc thơ 'Nam quốc sơn hà' trong đền Trương Hống, Trương Hát.",
+        "Rải truyền đơn kêu gọi quân Tống đầu hàng.",
+        "Sử dụng tù binh để tuyên truyền.",
+        "Viết thư hù dọa tướng giặc Quách Quỳ."
+      ],
+      "dap_an_dung": "Cho người giả làm thần đọc thơ 'Nam quốc sơn hà' trong đền Trương Hống, Trương Hát."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Địa danh nào gắn liền với chiến thắng của vua Quang Trung trước quân Thanh?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Bạch Đằng.",
+        "Chi Lăng.",
+        "Gò Đống Đa.",
+        "Hàm Tử."
+      ],
+      "dap_an_dung": "Gò Đống Đa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Đặc điểm nổi bật của nghệ thuật quân sự Việt Nam trong các cuộc chiến tranh giữ nước là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Chiến tranh nhân dân, thực hiện toàn dân đánh giặc.",
+        "Chỉ sử dụng quân đội chính quy tinh nhuệ.",
+        "Dựa hoàn toàn vào địa hình hiểm trở.",
+        "Sử dụng vũ khí thô sơ chống lại vũ khí hiện đại."
+      ],
+      "dap_an_dung": "Chiến tranh nhân dân, thực hiện toàn dân đánh giặc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng nào được xem là trận thủy chiến lớn nhất trong lịch sử chống ngoại xâm của dân tộc ta thế kỉ X-XV?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chiến thắng Bạch Đằng năm 938.",
+        "Chiến thắng Bạch Đằng năm 981.",
+        "Chiến thắng Bạch Đằng năm 1288.",
+        "Chiến thắng Rạch Gầm - Xoài Mút năm 1785."
+      ],
+      "dap_an_dung": "Chiến thắng Bạch Đằng năm 1288."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nữ tướng nào nổi tiếng nhất trong phong trào Tây Sơn, vợ của danh tướng Trần Quang Diệu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Bùi Thị Xuân.",
+        "Lê Chân.",
+        "Thiều Hoa.",
+        "Nguyễn Thị Minh Khai."
+      ],
+      "dap_an_dung": "Bùi Thị Xuân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Bài học nào về 'thế trận lòng dân' vẫn còn nguyên giá trị trong công cuộc bảo vệ Tổ quốc ngày nay?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Xây dựng khối đại đoàn kết toàn dân, 'quân với dân như cá với nước'.",
+        "Tập trung dân vào các khu đô thị lớn.",
+        "Trang bị vũ khí cho toàn bộ người dân.",
+        "Xây dựng tường rào kiên cố quanh biên giới."
+      ],
+      "dap_an_dung": "Xây dựng khối đại đoàn kết toàn dân, 'quân với dân như cá với nước'."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hành động Trần Hưng Đạo chủ động hòa giải xích mích với Trần Quang Khải thể hiện điều gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đặt lợi ích quốc gia dân tộc lên trên lợi ích cá nhân.",
+        "Sợ uy quyền của Trần Quang Khải.",
+        "Muốn tranh thủ sự ủng hộ để cướp ngôi.",
+        "Thực hiện mệnh lệnh của vua trần."
+      ],
+      "dap_an_dung": "Đặt lợi ích quốc gia dân tộc lên trên lợi ích cá nhân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Đâu là tên một loại vũ khí đặc biệt do Hồ Nguyên Trừng chế tạo?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nỏ liên châu.",
+        "Súng thần cơ.",
+        "Thuyền mông đồng.",
+        "Xe thiết giáp."
+      ],
+      "dap_an_dung": "Súng thần cơ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Mục đích chính của việc nhà Tống xâm lược Đại Việt năm 1075 là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Mở rộng lãnh thổ xuống phía Nam.",
+        "Giải quyết khủng hoảng nội bộ trong nước và dằn mặt các nước lân bang.",
+        "Trả thù cho thất bại năm 981.",
+        "Chiếm đoạt tài nguyên quý hiếm."
+      ],
+      "dap_an_dung": "Giải quyết khủng hoảng nội bộ trong nước và dằn mặt các nước lân bang."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Tây Kết, Hàm Tử, Chương Dương diễn ra trong cuộc kháng chiến nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chống Mông - Nguyên lần 2.",
+        "Chống Mông - Nguyên lần 1.",
+        "Chống Mông - Nguyên lần 3.",
+        "Chống Tống."
+      ],
+      "dap_an_dung": "Chống Mông - Nguyên lần 2."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào đánh dấu chế độ phong kiến phương Bắc vĩnh viễn không còn đô hộ nước ta?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chiến thắng Bạch Đằng (938).",
+        "Chiến thắng Bạch Đằng (1288).",
+        "Chiến thắng Chi Lăng - Xương Giang (1427).",
+        "Chiến thắng Ngọc Hồi - Đống Đa (1789)."
+      ],
+      "dap_an_dung": "Chiến thắng Bạch Đằng (938)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Kế sách 'đánh lâu dài' thường được áp dụng khi nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Khi lực lượng ta yếu hơn địch, cần thời gian để chuyển hóa lực lượng.",
+        "Khi lực lượng ta mạnh hơn địch áp đảo.",
+        "Khi địch đã suy yếu và chuẩn bị rút lui.",
+        "Khi ta muốn kết thúc chiến tranh nhanh chóng."
+      ],
+      "dap_an_dung": "Khi lực lượng ta yếu hơn địch, cần thời gian để chuyển hóa lực lượng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Việc Quang Trung lên ngôi Hoàng đế trước khi tiến quân ra Bắc có ý nghĩa gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Khẳng định danh nghĩa chính thống để quy tụ lòng dân và chỉ huy kháng chiến.",
+        "Để thỏa mãn tham vọng quyền lực cá nhân.",
+        "Để thách thức nhà Thanh.",
+        "Để đe dọa vua Lê Chiêu Thống."
+      ],
+      "dap_an_dung": "Khẳng định danh nghĩa chính thống để quy tụ lòng dân và chỉ huy kháng chiến."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu 'Bởi thế, giặc không đi được hàng trận, kị binh không phát huy được sở trường... Bộ binh và kị binh giặc bị chia cắt...' mô tả hiệu quả của chiến thuật nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Sử dụng địa hình sông ngòi, đầm lầy, rừng núi để chia cắt địch.",
+        "Đánh thành lũy kiên cố.",
+        "Dàn trận địa pháo lớn.",
+        "Tấn công trực diện trên đồng bằng."
+      ],
+      "dap_an_dung": "Sử dụng địa hình sông ngòi, đầm lầy, rừng núi để chia cắt địch."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là tác giả của 'Bình Ngô đại cáo', tổng kết cuộc kháng chiến chống Minh (giai đoạn giải phóng, nhưng liên quan đến lịch sử bảo vệ TQ)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Trãi.",
+        "Lê Lợi.",
+        "Trần Hưng Đạo.",
+        "Quang Trung."
+      ],
+      "dap_an_dung": "Nguyễn Trãi."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến chống Tống (1075-1077) là minh chứng cho sự phát triển vượt bậc của?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quốc gia Đại Việt thời Lý.",
+        "Quốc gia Đại Cồ Việt thời Đinh.",
+        "Quốc gia Đại Ngu thời Hồ.",
+        "Quốc gia Đại Nam thời Nguyễn."
+      ],
+      "dap_an_dung": "Quốc gia Đại Việt thời Lý."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao quân Mông - Nguyên thất bại cả 3 lần xâm lược Đại Việt?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Do vấp phải chiến tranh nhân dân, tinh thần đoàn kết và nghệ thuật quân sự tài tình của Đại Việt.",
+        "Do quân Mông - Nguyên chủ quan khinh địch.",
+        "Do khí hậu Đại Việt khắc nghiệt.",
+        "Tất cả các nguyên nhân trên."
+      ],
+      "dap_an_dung": "Tất cả các nguyên nhân trên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm khác biệt của cuộc kháng chiến chống Tống thời Tiền Lê (981) so với thời Lý (1075-1077) là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Thời Tiền Lê diễn ra ngay sau khi triều đình gặp biến động (vua Đinh mất), thời Lý diễn ra khi đất nước đang thịnh trị.",
+        "Thời Tiền Lê chủ động tấn công sang đất Tống.",
+        "Thời Tiền Lê kéo dài hơn thời Lý.",
+        "Thời Tiền Lê thất bại còn thời Lý thắng lợi."
+      ],
+      "dap_an_dung": "Thời Tiền Lê diễn ra ngay sau khi triều đình gặp biến động (vua Đinh mất), thời Lý diễn ra khi đất nước đang thịnh trị."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Nhận định về kế sách 'Vườn không nhà trống' trong kháng chiến chống Mông - Nguyên:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là biểu hiện của sự rút lui thụ động, không dám đánh địch.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Mục đích là bảo toàn lực lượng và gây khó khăn về hậu cần cho địch.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Kế sách này đòi hỏi sự đồng lòng, ủng hộ rất lớn từ nhân dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Kế sách này chỉ áp dụng hiệu quả ở vùng rừng núi.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về vai trò của Trần Hưng Đạo trong kháng chiến chống Mông - Nguyên:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Là Tổng chỉ huy quân đội trong cả cuộc kháng chiến lần 2 và 3.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Là tác giả của 'Hịch tướng sĩ' và 'Binh thư yếu lược'.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Là người trực tiếp giết chết tướng giặc Toa Đô.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Được nhân dân tôn vinh là Đức Thánh Trần.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về cuộc tấn công sang đất Tống của Lý Thường Kiệt (1075):",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là hành động xâm lược lãnh thổ nước khác.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Đây là đòn phủ đầu nhằm phá hủy các căn cứ quân sự chuẩn bị xâm lược của địch.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sau khi đạt được mục đích, Lý Thường Kiệt đã nhanh chóng rút quân về nước phòng thủ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc tấn công này đã tiêu diệt hoàn toàn quân chủ lực của nhà Tống.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về nguyên nhân thắng lợi của cuộc kháng chiến chống quân Thanh (1789):",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Sự chủ quan, kiêu ngạo của quân tướng nhà Thanh.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tinh thần yêu nước và sự ủng hộ của nhân dân Bắc Hà.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Có sự hỗ trợ vũ khí từ phương Tây.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Thiên tài quân sự của vua Quang Trung - Nguyễn Huệ.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đánh giá về nhà Hồ và cuộc kháng chiến chống Minh:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Nhà Hồ là triều đại có nhiều cải cách tiến bộ nhưng chưa hợp lòng dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc kháng chiến thất bại chủ yếu do kém về vũ khí.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Hồ Quý Ly đã không phát huy được sức mạnh của toàn dân (chiến tranh nhân dân).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sự thất bại của nhà Hồ dẫn đến ách đô hộ của nhà Minh trong 20 năm.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về ý nghĩa của chiến thắng Rạch Gầm - Xoài Mút:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là một trong những trận thủy chiến lừng lẫy nhất lịch sử.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đã đánh tan âm mưu xâm lược của quân Xiêm La.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Bảo vệ vững chắc chủ quyền vùng đất Nam Bộ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Kết thúc cuộc chiến tranh Trịnh - Nguyễn.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "So sánh nghệ thuật quân sự giữa kháng chiến chống Tống (Lý) và chống Mông - Nguyên (Trần):",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Nhà Lý thiên về phòng ngự tích cực (dựa vào phòng tuyến sông).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhà Trần thiên về rút lui chiến lược và vận động chiến.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cả hai đều sử dụng chiến thuật tập kích bất ngờ vào trại giặc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cả hai đều không coi trọng vai trò của thủy quân.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về tinh thần đoàn kết trong các cuộc kháng chiến:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Hội nghị Diên Hồng và Bình Than là biểu tượng của tinh thần đoàn kết thời Trần.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Trong kháng chiến chống Tống, Lý Thường Kiệt đã đoàn kết được cả quân triều đình và các tù trưởng dân tộc thiểu số.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhà Hồ thất bại vì chỉ dựa vào quân đội mà không đoàn kết được nhân dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đoàn kết quốc tế là yếu tố quyết định thắng lợi trong thời phong kiến.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về các vị anh hùng dân tộc trong chiến tranh bảo vệ Tổ quốc:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Ngô Quyền là người mở đầu kỷ nguyên độc lập.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Lý Thường Kiệt là người đầu tiên đưa ra tư tưởng chủ quyền 'Nam quốc sơn hà'.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Trần Hưng Đạo là người 3 lần đánh thắng quân Nguyên.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Quang Trung là người đánh bại quân Minh.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về nghệ thuật 'Tiên phát chế nhân' của Lý Thường Kiệt:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Là nghệ thuật phòng ngự thụ động.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Được áp dụng khi tương quan lực lượng ta và địch chênh lệch lớn (địch mạnh hơn).",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Được áp dụng để phá vỡ kế hoạch tấn công của địch ngay từ trong trứng nước.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chỉ được sử dụng duy nhất một lần trong lịch sử Việt Nam.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về tầm vóc của chiến thắng Bạch Đằng 1288:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Đã chôn vùi mộng bá chủ toàn cầu của đế chế Mông - Nguyên.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Là chiến thắng vĩ đại nhất của nhà Trần.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sau chiến thắng này, quân Nguyên không bao giờ dám xâm lược Đại Việt nữa.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chiến thắng này diễn ra vào mùa hè.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Tổng kết về các cuộc chiến tranh bảo vệ Tổ quốc từ thế kỉ X đến thế kỉ XIX:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Đa số các cuộc kháng chiến đều giành thắng lợi (trừ nhà Hồ và An Dương Vương).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Kẻ thù thường là các triều đại phong kiến phương Bắc hùng mạnh.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nghệ thuật quân sự Việt Nam không có gì đặc sắc, chủ yếu dựa vào may mắn.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Lòng yêu nước là vũ khí mạnh mẽ nhất của dân tộc.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc khởi nghĩa nào đã mở đầu cho thời kỳ đấu tranh giành độc lập, tự chủ của nhân dân ta thời Bắc thuộc?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Khởi nghĩa Bà Triệu.",
+        "Khởi nghĩa Hai Bà Trưng.",
+        "Khởi nghĩa Lý Bí.",
+        "Khởi nghĩa Mai Thúc Loan."
+      ],
+      "dap_an_dung": "Khởi nghĩa Hai Bà Trưng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Mục tiêu chung của các cuộc khởi nghĩa và chiến tranh giải phóng trong lịch sử Việt Nam là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Lật đổ chế độ phong kiến trong nước.",
+        "Mở rộng lãnh thổ sang các nước lân bang.",
+        "Đánh đuổi quân xâm lược, giành và giữ nền độc lập dân tộc.",
+        "Thiết lập quan hệ ngoại giao với phương Bắc."
+      ],
+      "dap_an_dung": "Đánh đuổi quân xâm lược, giành và giữ nền độc lập dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lời thề: 'Một xin rửa sạch nước thù / Hai xin dựng lại nghiệp xưa họ Hùng...' gắn liền với nhân vật nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Bà Triệu.",
+        "Trưng Trắc.",
+        "Dương Vân Nga.",
+        "Bùi Thị Xuân."
+      ],
+      "dap_an_dung": "Trưng Trắc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Hai Bà Trưng bùng nổ vào năm nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Năm 40.",
+        "Năm 248.",
+        "Năm 542.",
+        "Năm 938."
+      ],
+      "dap_an_dung": "Năm 40."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sau khi đánh đuổi quân Hán, Trưng Trắc được suy tôn là gì?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Bình Định Vương.",
+        "Trưng Vương (Vua Trưng).",
+        "Hoàng đế.",
+        "Đại vương."
+      ],
+      "dap_an_dung": "Trưng Vương (Vua Trưng)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói nổi tiếng: 'Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông...' là của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trưng Trắc.",
+        "Bà Triệu (Triệu Thị Trinh).",
+        "Lê Chân.",
+        "Nguyễn Thị Minh Khai."
+      ],
+      "dap_an_dung": "Bà Triệu (Triệu Thị Trinh)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc khởi nghĩa Lý Bí (542) đã dẫn đến sự ra đời của nhà nước nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đại Cồ Việt.",
+        "Đại Việt.",
+        "Vạn Xuân.",
+        "Đại Nam."
+      ],
+      "dap_an_dung": "Vạn Xuân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Người lãnh đạo cuộc kháng chiến chống quân Lương sau khi Lý Nam Đế mất là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Lý Phật Tử.",
+        "Triệu Quang Phục.",
+        "Khúc Thừa Dụ.",
+        "Dương Đình Nghệ."
+      ],
+      "dap_an_dung": "Triệu Quang Phục."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Triệu Quang Phục đã sử dụng chiến thuật gì để đánh bại quân Lương?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Đóng cọc trên sông Bạch Đằng.",
+        "Vườn không nhà trống.",
+        "Chiến tranh du kích, đánh địch ở vùng đầm lầy Dạ Trạch.",
+        "Công thành, diệt viện."
+      ],
+      "dap_an_dung": "Chiến tranh du kích, đánh địch ở vùng đầm lầy Dạ Trạch."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Mai Thúc Loan đã chọn địa điểm nào làm căn cứ chính cho cuộc khởi nghĩa của mình?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Hát Môn (Hà Nội).",
+        "Sa Nam (Nam Đàn, Nghệ An).",
+        "Đầm Dạ Trạch (Hưng Yên).",
+        "Núi Nưa (Thanh Hóa)."
+      ],
+      "dap_an_dung": "Sa Nam (Nam Đàn, Nghệ An)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nhân dân suy tôn Mai Thúc Loan danh hiệu gì?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Bố Cái Đại Vương.",
+        "Mai Hắc Đế.",
+        "Tiền Ngô Vương.",
+        "Dạ Trạch Vương."
+      ],
+      "dap_an_dung": "Mai Hắc Đế."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc khởi nghĩa Phùng Hưng (cuối thế kỉ VIII) nổ ra nhằm chống lại ách đô hộ của triều đại nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Nhà Hán.",
+        "Nhà Ngô.",
+        "Nhà Lương.",
+        "Nhà Đường."
+      ],
+      "dap_an_dung": "Nhà Đường."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người được nhân dân suy tôn là 'Bố Cái Đại Vương'?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Phùng Hưng.",
+        "Mai Thúc Loan.",
+        "Lý Bí.",
+        "Ngô Quyền."
+      ],
+      "dap_an_dung": "Phùng Hưng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào đánh dấu chấm dứt hơn 1000 năm Bắc thuộc, mở ra kỷ nguyên độc lập lâu dài cho dân tộc?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Khúc Thừa Dụ xưng Tiết độ sứ (905).",
+        "Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng (938).",
+        "Đinh Bộ Lĩnh dẹp loạn 12 sứ quân (968).",
+        "Lê Hoàn đánh thắng quân Tống (981)."
+      ],
+      "dap_an_dung": "Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng (938)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Năm 905, ai là người đã chớp thời cơ nhà Đường suy yếu để giành quyền tự chủ cho đất nước?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Khúc Thừa Dụ.",
+        "Khúc Hạo.",
+        "Dương Đình Nghệ.",
+        "Ngô Quyền."
+      ],
+      "dap_an_dung": "Khúc Thừa Dụ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm độc đáo trong nghệ thuật quân sự của cuộc khởi nghĩa Hai Bà Trưng là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Lần đầu tiên trong lịch sử, phụ nữ đứng lên lãnh đạo khởi nghĩa.",
+        "Sử dụng trận địa cọc ngầm.",
+        "Thực hiện chiến tranh du kích lâu dài.",
+        "Cầu viện sự giúp đỡ từ bên ngoài."
+      ],
+      "dap_an_dung": "Lần đầu tiên trong lịch sử, phụ nữ đứng lên lãnh đạo khởi nghĩa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân chính dẫn đến thất bại của các cuộc khởi nghĩa thời Bắc thuộc (trước thế kỉ X) là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Do lực lượng chênh lệch, các triều đại phong kiến phương Bắc còn mạnh.",
+        "Do nhân dân không ủng hộ.",
+        "Do không có tướng tài.",
+        "Do địa hình không thuận lợi."
+      ],
+      "dap_an_dung": "Do lực lượng chênh lệch, các triều đại phong kiến phương Bắc còn mạnh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ý nghĩa quan trọng nhất của các cuộc khởi nghĩa thời Bắc thuộc là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Thể hiện sức sống bền bỉ, ý chí quật cường giành lại độc lập của dân tộc.",
+        "Làm sụp đổ hoàn toàn các triều đại phong kiến Trung Quốc.",
+        "Giúp nước ta mở rộng lãnh thổ sang Trung Quốc.",
+        "Xây dựng được nền kinh tế phát triển rực rỡ."
+      ],
+      "dap_an_dung": "Thể hiện sức sống bền bỉ, ý chí quật cường giành lại độc lập của dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người đã tiêu diệt Kiều Công Tiễn để trừ họa bên trong trước khi đánh quân Nam Hán?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Dương Đình Nghệ.",
+        "Ngô Quyền.",
+        "Đinh Bộ Lĩnh.",
+        "Lê Hoàn."
+      ],
+      "dap_an_dung": "Ngô Quyền."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Địa điểm diễn ra trận quyết chiến chiến lược của Ngô Quyền năm 938 là ở đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Cửa biển Bạch Đằng.",
+        "Sông Như Nguyệt.",
+        "Thành Cổ Loa.",
+        "Đầm Dạ Trạch."
+      ],
+      "dap_an_dung": "Cửa biển Bạch Đằng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sau khi đánh bại quân Nam Hán, Ngô Quyền đã làm gì vào năm 939?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Lên ngôi Hoàng đế, đóng đô ở Hoa Lư.",
+        "Xưng Vương, đóng đô ở Cổ Loa, bỏ chức Tiết độ sứ.",
+        "Tiếp tục làm Tiết độ sứ của nhà Nam Hán.",
+        "Nhường ngôi cho Dương Đình Nghệ."
+      ],
+      "dap_an_dung": "Xưng Vương, đóng đô ở Cổ Loa, bỏ chức Tiết độ sứ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Lam Sơn (1418 - 1427) nổ ra nhằm chống lại quân xâm lược nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Quân Minh.",
+        "Quân Thanh.",
+        "Quân Mông - Nguyên.",
+        "Quân Tống."
+      ],
+      "dap_an_dung": "Quân Minh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hào kiệt nào đã dâng 'Bình Ngô sách' cho Lê Lợi?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Trãi.",
+        "Nguyễn Chích.",
+        "Lê Lai.",
+        "Trần Nguyên Hãn."
+      ],
+      "dap_an_dung": "Nguyễn Trãi."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Căn cứ ban đầu của cuộc khởi nghĩa Lam Sơn nằm ở đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Rừng núi Thanh Hóa.",
+        "Rừng núi Nghệ An.",
+        "Vùng đồng bằng Bắc Bộ.",
+        "Vùng núi Cao Bằng."
+      ],
+      "dap_an_dung": "Rừng núi Thanh Hóa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao Lê Lợi quyết định tạm thời hòa hoãn với quân Minh vào năm 1423?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Để chờ viện binh.",
+        "Để củng cố lực lượng vì nghĩa quân đang gặp nhiều khó khăn, thiếu thốn.",
+        "Để chuẩn bị đầu hàng.",
+        "Để lừa địch vào bẫy."
+      ],
+      "dap_an_dung": "Để củng cố lực lượng vì nghĩa quân đang gặp nhiều khó khăn, thiếu thốn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Kế hoạch chuyển địa bàn hoạt động vào Nghệ An (1424) là đề xuất của ai?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Nguyễn Trãi.",
+        "Nguyễn Chích.",
+        "Lê Lợi.",
+        "Lê Lai."
+      ],
+      "dap_an_dung": "Nguyễn Chích."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện 'Lê Lai liều mình cứu chúa' diễn ra trong bối cảnh nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Nghĩa quân đang thắng thế, truy kích địch.",
+        "Nghĩa quân bị bao vây nguy khốn trên núi Chí Linh.",
+        "Nghĩa quân đang tiến quân ra Bắc.",
+        "Khi Lê Lợi lên ngôi vua."
+      ],
+      "dap_an_dung": "Nghĩa quân bị bao vây nguy khốn trên núi Chí Linh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng nào đã mở đường cho nghĩa quân Lam Sơn tiến ra Bắc?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Chiến thắng Tốt Động - Chúc Động.",
+        "Chiến thắng Chi Lăng - Xương Giang.",
+        "Giải phóng Nghệ An, Tân Bình, Thuận Hóa.",
+        "Chiến thắng Ngọc Hồi."
+      ],
+      "dap_an_dung": "Giải phóng Nghệ An, Tân Bình, Thuận Hóa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong trận Tốt Động - Chúc Động, nghĩa quân Lam Sơn đã sử dụng lối đánh nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Phục kích.",
+        "Công thành.",
+        "Thủy chiến.",
+        "Đánh du kích."
+      ],
+      "dap_an_dung": "Phục kích."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu thơ 'Nướng dân đen trên ngọn lửa hung tàn' trong Bình Ngô đại cáo tố cáo tội ác của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Giặc Minh.",
+        "Giặc Thanh.",
+        "Giặc Tống.",
+        "Giặc Nguyên."
+      ],
+      "dap_an_dung": "Giặc Minh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm khác biệt cơ bản về phương thức giành độc lập của họ Khúc (905) so với các cuộc khởi nghĩa trước đó là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Dùng bạo lực cách mạng để lật đổ chính quyền đô hộ.",
+        "Lợi dụng lúc phương Bắc suy yếu để tự xưng chức quan (Tiết độ sứ), giành quyền tự chủ khôn khéo.",
+        "Cầu viện các nước lân bang.",
+        "Dùng tiền mua chuộc quan lại phương Bắc."
+      ],
+      "dap_an_dung": "Lợi dụng lúc phương Bắc suy yếu để tự xưng chức quan (Tiết độ sứ), giành quyền tự chủ khôn khéo."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Hai Bà Trưng có ý nghĩa như thế nào trong tiến trình lịch sử?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Kết thúc vĩnh viễn thời kỳ Bắc thuộc.",
+        "Mở đầu cho truyền thống chống ngoại xâm kiên cường của phụ nữ Việt Nam.",
+        "Thành lập được nhà nước phong kiến tập quyền vững mạnh.",
+        "Mở rộng lãnh thổ xuống phía Nam."
+      ],
+      "dap_an_dung": "Mở đầu cho truyền thống chống ngoại xâm kiên cường của phụ nữ Việt Nam."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tên gọi 'Vạn Xuân' của nhà nước thời Lý Bí mang ý nghĩa gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Mong muốn đất nước mãi mãi tươi đẹp, trường tồn như vạn mùa xuân.",
+        "Đất nước có vạn người tài giỏi.",
+        "Đất nước có vạn quân lính.",
+        "Đất nước giàu có vạn lượng vàng."
+      ],
+      "dap_an_dung": "Mong muốn đất nước mãi mãi tươi đẹp, trường tồn như vạn mùa xuân."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao các cuộc khởi nghĩa thời Bắc thuộc nổ ra liên tục?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Do chính sách cai trị tàn bạo, bóc lột hà khắc và đồng hóa của các triều đại phương Bắc.",
+        "Do người Việt thích chiến tranh.",
+        "Do xúi giục của các thế lực bên ngoài.",
+        "Do tranh giành quyền lực nội bộ."
+      ],
+      "dap_an_dung": "Do chính sách cai trị tàn bạo, bóc lột hà khắc và đồng hóa của các triều đại phương Bắc."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đánh giá về cuộc khởi nghĩa Hai Bà Trưng (năm 40):",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là cuộc khởi nghĩa đầu tiên chống lại ách đô hộ của phong kiến phương Bắc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc khởi nghĩa chỉ giành được thắng lợi ở khu vực Mê Linh.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chính quyền của Hai Bà Trưng duy trì được nền độc lập trong khoảng 3 năm.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc khởi nghĩa có sự tham gia đông đảo của các nữ tướng.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về cuộc khởi nghĩa Lý Bí và nhà nước Vạn Xuân:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Lý Bí lên ngôi Hoàng đế (Lý Nam Đế) thể hiện ý thức ngang hàng với hoàng đế Trung Hoa.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhà nước Vạn Xuân tồn tại liên tục, không bị gián đoạn cho đến thế kỷ X.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Triệu Quang Phục kế tục sự nghiệp, sử dụng lối đánh du kích tại đầm Dạ Trạch.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc khởi nghĩa thất bại hoàn toàn ngay sau khi Lý Nam Đế mất.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về họ Khúc và họ Dương (đầu thế kỷ X):",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Khúc Thừa Dụ đã giành quyền tự chủ bằng con đường khởi nghĩa vũ trang đẫm máu.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Họ Khúc thực hiện chính sách ngoại giao mềm dẻo 'Thần phục giả vờ' (nhận chức Tiết độ sứ).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Dương Đình Nghệ là người đánh bại quân Nam Hán lần thứ nhất (931).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Giai đoạn này được gọi là thời kỳ 'Tự chủ', đặt nền móng cho độc lập hoàn toàn.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về chiến thắng Bạch Đằng năm 938 của Ngô Quyền:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Ngô Quyền đã kế thừa kinh nghiệm đánh giặc trên sông nước của Dương Đình Nghệ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chiến thắng này chỉ có ý nghĩa quân sự, không có ý nghĩa chính trị.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Trận địa cọc ngầm là sáng tạo quân sự độc đáo, tận dụng địa thế và thủy triều.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sự kiện này mở ra thời đại độc lập, tự chủ lâu dài cho dân tộc Việt Nam.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về cuộc khởi nghĩa Mai Thúc Loan (Mai Hắc Đế):",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Khởi nghĩa nổ ra ở vùng Hoan Châu (Nghệ An - Hà Tĩnh).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Mai Thúc Loan đã liên kết với các nước lân bang (Lâm Ấp, Chân Lạp) để chống nhà Đường.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cuộc khởi nghĩa nhanh chóng bị dập tắt và không để lại tiếng vang gì.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Nhà Đường phải huy động hàng chục vạn quân mới đàn áp được.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Nhận định về phong trào đấu tranh thời Bắc thuộc:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Diễn ra liên tục, bền bỉ, rộng khắp.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tất cả các cuộc khởi nghĩa đều do tầng lớp quý tộc lãnh đạo.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Mục tiêu cao nhất là giành lại độc lập dân tộc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tuy thất bại nhiều lần nhưng đã hun đúc ý chí và tạo tiền đề cho chiến thắng năm 938.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về giai đoạn đầu của khởi nghĩa Lam Sơn:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Nghĩa quân gặp vô vàn khó khăn, có lúc chỉ còn hơn 100 người.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Lê Lợi đã phải 3 lần rút quân lên núi Chí Linh để bảo toàn lực lượng.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Quân Minh dễ dàng tiêu diệt nghĩa quân ngay từ đầu.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Tinh thần 'vượt gian khổ' là đặc điểm nổi bật trong giai đoạn này.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về Nguyễn Trãi và vai trò của ông trong khởi nghĩa Lam Sơn:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Ông là người dâng 'Bình Ngô sách' với chiến lược 'Tâm công' (đánh vào lòng người).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông là người trực tiếp cầm quân chỉ huy tất cả các trận đánh lớn.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Các văn kiện ngoại giao, thư từ dụ hàng giặc đều do ông soạn thảo.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tư tưởng 'Việc nhân nghĩa cốt ở yên dân' là kim chỉ nam của cuộc khởi nghĩa.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trận đánh nào có ý nghĩa quyết định thắng lợi của cuộc khởi nghĩa Lam Sơn, tiêu diệt viện binh địch?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Trận Tốt Động - Chúc Động.",
+        "Trận Chi Lăng - Xương Giang.",
+        "Trận Ngọc Hồi - Đống Đa.",
+        "Trận Bạch Đằng."
+      ],
+      "dap_an_dung": "Trận Chi Lăng - Xương Giang."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tướng giặc nào của nhà Minh đã bị chém đầu tại ải Chi Lăng năm 1427?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Vương Thông.",
+        "Liễu Thăng.",
+        "Mộc Thạnh.",
+        "Trương Phụ."
+      ],
+      "dap_an_dung": "Liễu Thăng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện 'Hội thề Đông Quan' (12/1427) thể hiện tư tưởng hòa hiếu nào của dân tộc ta?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Đuổi cùng giết tận kẻ thù.",
+        "Mở đường hiếu sinh, cấp thuyền ngựa cho giặc về nước để dập tắt muôn đời chiến tranh.",
+        "Bắt tướng giặc phải quỳ gối xin hàng.",
+        "Đòi bồi thường chiến phí nặng nề."
+      ],
+      "dap_an_dung": "Mở đường hiếu sinh, cấp thuyền ngựa cho giặc về nước để dập tắt muôn đời chiến tranh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Phong trào Tây Sơn bùng nổ vào năm 1771 tại đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Tây Sơn thượng đạo (Gia Lai).",
+        "Tây Sơn hạ đạo (Bình Định).",
+        "Phú Xuân (Huế).",
+        "Gia Định (Sài Gòn)."
+      ],
+      "dap_an_dung": "Tây Sơn thượng đạo (Gia Lai)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khẩu hiệu nổi tiếng nào đã thu hút đông đảo nông dân tham gia phong trào Tây Sơn trong giai đoạn đầu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Phù Lê diệt Trịnh.",
+        "Lấy của người giàu chia cho người nghèo.",
+        "Tận trung báo quốc.",
+        "Nam quốc sơn hà Nam đế cư."
+      ],
+      "dap_an_dung": "Lấy của người giàu chia cho người nghèo."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Một trong những công lao to lớn của phong trào Tây Sơn đối với lịch sử dân tộc là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Xây dựng hệ thống thủy lợi hoàn chỉnh.",
+        "Bước đầu hoàn thành sự nghiệp thống nhất đất nước sau nhiều thế kỉ chia cắt.",
+        "Mở rộng lãnh thổ sang Lào và Campuchia.",
+        "Phát minh ra súng thần cơ."
+      ],
+      "dap_an_dung": "Bước đầu hoàn thành sự nghiệp thống nhất đất nước sau nhiều thế kỉ chia cắt."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Phong trào Tây Sơn đã lần lượt lật đổ các tập đoàn phong kiến nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Chúa Nguyễn, chúa Trịnh, vua Lê.",
+        "Nhà Mạc, chúa Trịnh, chúa Nguyễn.",
+        "Nhà Hồ, nhà Lê, chúa Trịnh.",
+        "Chúa Nguyễn, nhà Minh, nhà Thanh."
+      ],
+      "dap_an_dung": "Chúa Nguyễn, chúa Trịnh, vua Lê."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện Pháp nổ súng tấn công Đà Nẵng ngày 1/9/1858 báo hiệu điều gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Pháp bắt đầu xâm lược Việt Nam.",
+        "Pháp muốn thiết lập quan hệ buôn bán.",
+        "Pháp giúp nhà Nguyễn đánh dẹp nội loạn.",
+        "Pháp trả đũa việc truyền giáo bị cấm."
+      ],
+      "dap_an_dung": "Pháp bắt đầu xâm lược Việt Nam."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người chỉ huy quân dân ta anh dũng chống trả quân Pháp tại mặt trận Đà Nẵng (1858)?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Hoàng Diệu.",
+        "Nguyễn Tri Phương.",
+        "Trương Định.",
+        "Phan Thanh Giản."
+      ],
+      "dap_an_dung": "Nguyễn Tri Phương."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói: 'Bao giờ người Tây nhổ hết cỏ nước Nam thì mới hết người Nam đánh Tây' là của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Trương Định.",
+        "Nguyễn Trung Trực.",
+        "Nguyễn Đình Chiểu.",
+        "Hoàng Diệu."
+      ],
+      "dap_an_dung": "Nguyễn Trung Trực."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến công nổi tiếng nhất của Nguyễn Trung Trực trên sông Vàm Cỏ Đông là gì?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đánh chìm tàu Ét-pê-răng (Hy Vọng) của Pháp.",
+        "Tiêu diệt đồn Chí Hòa.",
+        "Đốt cháy kho lương của giặc.",
+        "Bắt sống tướng Pháp."
+      ],
+      "dap_an_dung": "Đánh chìm tàu Ét-pê-răng (Hy Vọng) của Pháp."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nhân vật lịch sử nào được nhân dân suy tôn là 'Bình Tây Đại nguyên soái'?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Trung Trực.",
+        "Trương Định.",
+        "Nguyễn Hữu Huân.",
+        "Võ Duy Dương."
+      ],
+      "dap_an_dung": "Trương Định."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Với Hiệp ước Nhâm Tuất (1862), triều đình nhà Nguyễn đã nhượng cho Pháp vùng đất nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "3 tỉnh miền Tây Nam Kì.",
+        "3 tỉnh miền Đông Nam Kì và đảo Côn Lôn.",
+        "Toàn bộ Nam Kì.",
+        "Khu vực Đà Nẵng và lân cận."
+      ],
+      "dap_an_dung": "3 tỉnh miền Đông Nam Kì và đảo Côn Lôn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân chủ yếu khiến quân đội triều đình nhà Nguyễn thất bại nhanh chóng trước quân Pháp là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Vũ khí quá lạc hậu.",
+        "Đường lối chỉ đạo chiến tranh sai lầm (thiên về phòng ngự, cầu hòa), thiếu quyết tâm.",
+        "Quân Pháp quá đông.",
+        "Nhân dân không ủng hộ triều đình."
+      ],
+      "dap_an_dung": "Đường lối chỉ đạo chiến tranh sai lầm (thiên về phòng ngự, cầu hòa), thiếu quyết tâm."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tổng đốc thành Hà Nội đã tuẫn tiết khi thành thất thủ vào năm 1882 là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Nguyễn Tri Phương.",
+        "Hoàng Diệu.",
+        "Phan Thanh Giản.",
+        "Lương Ngọc Quyến."
+      ],
+      "dap_an_dung": "Hoàng Diệu."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Hiệp ước nào đánh dấu việc triều đình nhà Nguyễn chính thức thừa nhận sự bảo hộ của Pháp trên toàn cõi Việt Nam, chấm dứt tư cách quốc gia độc lập?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Hiệp ước Nhâm Tuất (1862).",
+        "Hiệp ước Giáp Tuất (1874).",
+        "Hiệp ước Hác-măng (1883) và Pa-tơ-nốt (1884).",
+        "Hiệp ước Thiên Tân (1885)."
+      ],
+      "dap_an_dung": "Hiệp ước Hác-măng (1883) và Pa-tơ-nốt (1884)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm khác biệt của cuộc khởi nghĩa Lam Sơn so với các cuộc khởi nghĩa thời Bắc thuộc là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Có quy mô rộng lớn cả nước.",
+        "Có căn cứ địa vững chắc và sự lãnh đạo của bộ chỉ huy tài ba ngay từ đầu.",
+        "Kết hợp giữa quân sự, chính trị và ngoại giao (tâm công).",
+        "Tất cả các ý trên."
+      ],
+      "dap_an_dung": "Tất cả các ý trên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tại sao nói phong trào Tây Sơn mang tính chất của một cuộc chiến tranh giải phóng?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Vì đã đánh đổ chúa Nguyễn.",
+        "Vì đã đánh đổ chúa Trịnh.",
+        "Vì đã đánh tan quân xâm lược Xiêm và Thanh, bảo vệ độc lập dân tộc.",
+        "Vì đã xóa bỏ ranh giới sông Gianh."
+      ],
+      "dap_an_dung": "Vì đã đánh tan quân xâm lược Xiêm và Thanh, bảo vệ độc lập dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong cuộc kháng chiến chống Pháp ở Nam Kì, phong trào 'Tị địa' là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Quan lại và nhân dân dời nhà cửa đi nơi khác, không hợp tác với giặc.",
+        "Nhân dân ở lại bám đất giữ làng.",
+        "Đầu hàng giặc để được yên ổn.",
+        "Tổ chức du kích đánh giặc trong thành phố."
+      ],
+      "dap_an_dung": "Quan lại và nhân dân dời nhà cửa đi nơi khác, không hợp tác với giặc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thuật 'Vườn không nhà trống' được Nguyễn Tri Phương áp dụng tại mặt trận nào?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Đà Nẵng (1858).",
+        "Gia Định (1859).",
+        "Hà Nội (1873).",
+        "Đại đồn Chí Hòa (1861)."
+      ],
+      "dap_an_dung": "Đà Nẵng (1858)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Cầu Giấy lần thứ nhất (1873) đã tiêu diệt tướng Pháp nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Gác-ni-ê.",
+        "Ri-vi-e.",
+        "Cuốc-bê.",
+        "Đu-pu-y."
+      ],
+      "dap_an_dung": "Gác-ni-ê."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thắng Cầu Giấy lần thứ hai (1883) là chiến công của lực lượng nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Quân đội triều đình nhà Nguyễn.",
+        "Quân Cờ Đen của Lưu Vĩnh Phúc phối hợp với quân của Hoàng Tá Viêm.",
+        "Nghĩa quân Trương Định.",
+        "Nghĩa quân Yên Thế."
+      ],
+      "dap_an_dung": "Quân Cờ Đen của Lưu Vĩnh Phúc phối hợp với quân của Hoàng Tá Viêm."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vì sao Nguyễn Trãi viết 'Bình Ngô đại cáo'?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Để tuyên bố kết thúc chiến tranh, khẳng định nền độc lập và hòa bình.",
+        "Để kêu gọi quân Minh đầu hàng.",
+        "Để xin cầu hòa với nhà Minh.",
+        "Để phát động cuộc khởi nghĩa mới."
+      ],
+      "dap_an_dung": "Để tuyên bố kết thúc chiến tranh, khẳng định nền độc lập và hòa bình."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tư tưởng 'Việc nhân nghĩa cốt ở yên dân / Quân điếu phạt trước lo trừ bạo' là của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Lê Lợi.",
+        "Nguyễn Trãi.",
+        "Trần Hưng Đạo.",
+        "Quang Trung."
+      ],
+      "dap_an_dung": "Nguyễn Trãi."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Người cắm cờ trên thành Thăng Long sau khi quân Tây Sơn tiến ra Bắc lần đầu (1786) là ai?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Nguyễn Huệ.",
+        "Nguyễn Nhạc.",
+        "Nguyễn Hữu Chỉnh.",
+        "Ngô Thì Nhậm."
+      ],
+      "dap_an_dung": "Nguyễn Huệ."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Thái độ của nhân dân Nam Kì trước việc triều đình kí Hiệp ước 1862 là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đồng tình, ủng hộ triều đình.",
+        "Phản đối lệnh bãi binh, tiếp tục kháng chiến ('Phan Lâm mãi quốc, triều đình khí dân').",
+        "Bỏ đi nơi khác sinh sống.",
+        "Chờ đợi sự giúp đỡ của nước ngoài."
+      ],
+      "dap_an_dung": "Phản đối lệnh bãi binh, tiếp tục kháng chiến ('Phan Lâm mãi quốc, triều đình khí dân')."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nghĩa quân Lam Sơn được tổ chức theo mô hình nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Ngụ binh ư nông.",
+        "Quân đội đánh thuê chuyên nghiệp.",
+        "Lính thú.",
+        "Dân quân tự vệ."
+      ],
+      "dap_an_dung": "Ngụ binh ư nông."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Ai là người đã chế tạo súng trường theo mẫu của Pháp để trang bị cho nghĩa quân?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Cao Thắng (trong khởi nghĩa Hương Khê).",
+        "Trương Định.",
+        "Nguyễn Tri Phương.",
+        "Phan Đình Phùng."
+      ],
+      "dap_an_dung": "Cao Thắng (trong khởi nghĩa Hương Khê)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự khác biệt lớn nhất giữa phong trào Tây Sơn và các cuộc khởi nghĩa nông dân đàng Ngoài thế kỉ XVIII là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Quy mô rộng lớn hơn.",
+        "Mục tiêu không chỉ là lật đổ phong kiến mà còn đảm nhận sứ mệnh dân tộc (thống nhất, đánh ngoại xâm).",
+        "Kéo dài thời gian hơn.",
+        "Có nhiều tướng tài hơn."
+      ],
+      "dap_an_dung": "Mục tiêu không chỉ là lật đổ phong kiến mà còn đảm nhận sứ mệnh dân tộc (thống nhất, đánh ngoại xâm)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc kháng chiến của quân dân Hà Nội năm 1873 và 1882 có điểm gì chung?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đều chiến thắng vang dội tại Cầu Giấy khiến tướng Pháp tử trận.",
+        "Đều giữ vững được thành Hà Nội.",
+        "Đều được triều đình Huế hỗ trợ hết mình.",
+        "Đều kết thúc bằng hiệp ước hòa bình."
+      ],
+      "dap_an_dung": "Đều chiến thắng vang dội tại Cầu Giấy khiến tướng Pháp tử trận."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Câu nói 'Thần không sợ đánh, chỉ sợ lòng dân không theo' là của ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Hồ Nguyên Trừng.",
+        "Nguyễn Trãi.",
+        "Trương Định.",
+        "Nguyễn Tri Phương."
+      ],
+      "dap_an_dung": "Hồ Nguyên Trừng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Bài học kinh nghiệm lớn nhất rút ra từ sự thất bại của triều Nguyễn trong kháng chiến chống Pháp là gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Phải có vũ khí hiện đại mới đánh được giặc.",
+        "Phải biết phát huy sức mạnh đại đoàn kết toàn dân tộc.",
+        "Phải dựa vào sự giúp đỡ của nước ngoài.",
+        "Phải xây dựng thành lũy kiên cố."
+      ],
+      "dap_an_dung": "Phải biết phát huy sức mạnh đại đoàn kết toàn dân tộc."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tác phẩm 'Bình Ngô đại cáo' được coi là bản Tuyên ngôn độc lập thứ mấy của nước ta?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Thứ nhất.",
+        "Thứ hai.",
+        "Thứ ba.",
+        "Duy nhất."
+      ],
+      "dap_an_dung": "Thứ hai."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Vùng đất nào được coi là 'đất tổ' của phong trào Tây Sơn?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Tây Sơn (Bình Định).",
+        "Thanh Hóa.",
+        "Nghệ An.",
+        "Phú Xuân."
+      ],
+      "dap_an_dung": "Tây Sơn (Bình Định)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Biểu hiện nào cho thấy Nguyễn Huệ là một thiên tài quân sự?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Hành quân thần tốc, táo bạo, bất ngờ.",
+        "Biết lợi dụng yếu tố thủy triều.",
+        "Sử dụng vũ khí phương Tây.",
+        "Luôn phòng ngự chặt chẽ."
+      ],
+      "dap_an_dung": "Hành quân thần tốc, táo bạo, bất ngờ."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về trận Chi Lăng - Xương Giang (1427) trong khởi nghĩa Lam Sơn:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là trận quyết chiến chiến lược tiêu diệt 10 vạn viện binh của Liễu Thăng.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nghĩa quân đã sử dụng địa thế hiểm trở của ải Chi Lăng để phục kích.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sau trận này, Vương Thông ở Đông Quan vẫn kiên quyết cố thủ chờ viện binh khác.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Chiến thắng này buộc nhà Minh phải chấp nhận hòa hoãn và rút quân về nước.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đánh giá về vai trò của phong trào Tây Sơn:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Là phong trào nông dân nhưng đã vươn lên làm nhiệm vụ dân tộc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chỉ giải quyết được vấn đề mâu thuẫn giai cấp, không thống nhất được đất nước.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Đã tạo tiền đề cơ bản cho sự thống nhất đất nước vào thế kỷ XIX.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Lần đầu tiên mở rộng bờ cõi xuống tận Cà Mau.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về Trương Định và phong trào kháng chiến chống Pháp ở Nam Kì:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Trương Định tuân lệnh vua Tự Đức bãi binh để về An Giang nhậm chức.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Ông được nhân dân suy tôn là 'Bình Tây Đại nguyên soái'.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông quyết định ở lại Gò Công tiếp tục kháng chiến cùng nhân dân.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Phong trào của ông giành thắng lợi hoàn toàn, đuổi được Pháp khỏi Nam Kì.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về chiến thắng Cầu Giấy năm 1873:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Quân Pháp do Gác-ni-ê chỉ huy bị phục kích và tiêu diệt.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Chiến thắng này làm quân Pháp hoang mang, triều đình Huế phấn khởi tấn công.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Quân triều đình đã phối hợp chặt chẽ với quân Cờ Đen của Lưu Vĩnh Phúc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Triều đình Huế đã tận dụng chiến thắng này để buộc Pháp rút khỏi Bắc Kì hoàn toàn.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về Nguyễn Trung Trực:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Ông là thủ lĩnh phong trào kháng chiến ở Rạch Giá, Kiên Giang.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Câu nói nổi tiếng: 'Bao giờ người Tây nhổ hết cỏ nước Nam...'.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông đã đốt cháy tàu Ét-pê-răng trên sông Vàm Cỏ Đông.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông bị Pháp bắt và đày ra Côn Đảo cho đến chết.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Nhận xét về thái độ của triều đình nhà Nguyễn trước sự xâm lược của Pháp (1858-1884):",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Kiên quyết kháng chiến đến cùng, không thỏa hiệp.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Có tổ chức kháng chiến nhưng nặng về phòng ngự, thiếu chủ động.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Tư tưởng cầu hòa, ảo tưởng vào con đường thương thuyết.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Sẵn sàng bán nước ngay từ tiếng súng đầu tiên.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về Hiệp ước Pa-tơ-nốt (1884):",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Là hiệp ước cuối cùng nhà Nguyễn kí với Pháp.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Công nhận quyền bảo hộ của Pháp ở Bắc Kì và Trung Kì.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Biến Việt Nam từ một nước phong kiến độc lập thành nước thuộc địa nửa phong kiến.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Pháp trả lại quyền cai trị Nam Kì cho nhà Nguyễn.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "So sánh chiến thuật của Nguyễn Tri Phương và Hoàng Diệu khi giữ thành Hà Nội:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Cả hai đều chiến đấu dũng cảm và tử tiết vì thành.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nguyễn Tri Phương chủ động tấn công địch từ xa, Hoàng Diệu cố thủ trong thành.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Cả hai đều không nhận được sự chi viện kịp thời từ triều đình Huế.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Thất bại của họ đánh dấu sự bất lực của lối đánh phòng ngự cổ điển trước vũ khí phương Tây.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc phản công của phái chủ chiến tại kinh thành Huế diễn ra vào thời gian nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đêm mồng 4 rạng sáng mồng 5/7/1885.",
+        "Đêm mồng 5 rạng sáng mồng 6/6/1884.",
+        "Ngày 1/9/1858.",
+        "Ngày 20/11/1873."
+      ],
+      "dap_an_dung": "Đêm mồng 4 rạng sáng mồng 5/7/1885."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Người đứng đầu phái chủ chiến trong triều đình Huế là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Vua Hàm Nghi.",
+        "Tôn Thất Thuyết.",
+        "Nguyễn Văn Tường.",
+        "Trần Xuân Soạn."
+      ],
+      "dap_an_dung": "Tôn Thất Thuyết."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiếu Cần Vương được ban hành lần đầu tiên tại đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Kinh thành Huế.",
+        "Thành Tân Sở (Quảng Trị).",
+        "Đồn Mang Cá.",
+        "Hương Khê (Hà Tĩnh)."
+      ],
+      "dap_an_dung": "Thành Tân Sở (Quảng Trị)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Mục đích của Chiếu Cần Vương là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Kêu gọi nhân dân giúp vua cứu nước, khôi phục vương triều phong kiến.",
+        "Kêu gọi thực dân Pháp ngừng bắn.",
+        "Kêu gọi văn thân, sĩ phu cải cách đất nước.",
+        "Thành lập một nhà nước dân chủ mới."
+      ],
+      "dap_an_dung": "Kêu gọi nhân dân giúp vua cứu nước, khôi phục vương triều phong kiến."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Phong trào Cần Vương phát triển qua mấy giai đoạn?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "2 giai đoạn (1885-1888 và 1888-1896).",
+        "3 giai đoạn.",
+        "4 giai đoạn.",
+        "Diễn ra liên tục không phân chia giai đoạn."
+      ],
+      "dap_an_dung": "2 giai đoạn (1885-1888 và 1888-1896)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào đánh dấu mốc kết thúc giai đoạn 1 của phong trào Cần Vương?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Tôn Thất Thuyết sang Trung Quốc cầu viện.",
+        "Vua Hàm Nghi bị bắt (11/1888).",
+        "Khởi nghĩa Ba Đình thất bại.",
+        "Khởi nghĩa Hương Khê bùng nổ."
+      ],
+      "dap_an_dung": "Vua Hàm Nghi bị bắt (11/1888)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lãnh đạo của cuộc khởi nghĩa Ba Đình (1886-1887) là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Phạm Bành và Đinh Công Tráng.",
+        "Nguyễn Thiện Thuật.",
+        "Phan Đình Phùng.",
+        "Hoàng Hoa Thám."
+      ],
+      "dap_an_dung": "Phạm Bành và Đinh Công Tráng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm độc đáo nhất trong cách xây dựng căn cứ của khởi nghĩa Ba Đình là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Dựa vào địa hình rừng núi hiểm trở.",
+        "Biến 3 làng Mậu Thịnh, Thượng Thọ, Mỹ Khê thành một pháo đài kiên cố, ngập nước bao quanh.",
+        "Xây dựng hệ thống hầm ngầm dưới lòng đất.",
+        "Sử dụng chiến thuật vườn không nhà trống."
+      ],
+      "dap_an_dung": "Biến 3 làng Mậu Thịnh, Thượng Thọ, Mỹ Khê thành một pháo đài kiên cố, ngập nước bao quanh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lãnh đạo cuộc khởi nghĩa Bãi Sậy (1883-1892) là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đinh Công Tráng.",
+        "Nguyễn Thiện Thuật (Tán Thuật).",
+        "Cao Thắng.",
+        "Tống Duy Tân."
+      ],
+      "dap_an_dung": "Nguyễn Thiện Thuật (Tán Thuật)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Chiến thuật tác chiến chủ yếu của nghĩa quân Bãi Sậy là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đánh du kích, dựa vào địa thế đầm lầy, lau sậy ở vùng đồng bằng.",
+        "Xây dựng thành lũy cố định để tử thủ.",
+        "Tổ chức các trận đánh lớn đối đầu trực diện.",
+        "Rút quân sang biên giới."
+      ],
+      "dap_an_dung": "Đánh du kích, dựa vào địa thế đầm lầy, lau sậy ở vùng đồng bằng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cuộc khởi nghĩa nào được đánh giá là tiêu biểu nhất, quy mô nhất trong phong trào Cần Vương?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Khởi nghĩa Ba Đình.",
+        "Khởi nghĩa Bãi Sậy.",
+        "Khởi nghĩa Hương Khê.",
+        "Khởi nghĩa Hùng Lĩnh."
+      ],
+      "dap_an_dung": "Khởi nghĩa Hương Khê."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lãnh đạo tối cao của khởi nghĩa Hương Khê là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Cao Thắng.",
+        "Phan Đình Phùng.",
+        "Nguyễn Thiện Thuật.",
+        "Hoàng Diệu."
+      ],
+      "dap_an_dung": "Phan Đình Phùng."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Hương Khê kéo dài trong khoảng thời gian nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "1885 - 1888.",
+        "1885 - 1892.",
+        "1885 - 1896.",
+        "1884 - 1913."
+      ],
+      "dap_an_dung": "1885 - 1896."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Địa bàn hoạt động chủ yếu của khởi nghĩa Hương Khê thuộc các tỉnh nào?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Thanh Hóa, Nghệ An.",
+        "Thanh Hóa, Hưng Yên.",
+        "Hà Tĩnh, Quảng Bình, Nghệ An, Thanh Hóa.",
+        "Bắc Giang, Thái Nguyên."
+      ],
+      "dap_an_dung": "Hà Tĩnh, Quảng Bình, Nghệ An, Thanh Hóa."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cao Thắng có đóng góp nổi bật gì cho nghĩa quân Hương Khê?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Xây dựng hệ thống công sự.",
+        "Chiêu mộ binh lính từ nước ngoài.",
+        "Nghiên cứu và chế tạo thành công súng trường theo mẫu của Pháp.",
+        "Soạn thảo các văn kiện ngoại giao."
+      ],
+      "dap_an_dung": "Nghiên cứu và chế tạo thành công súng trường theo mẫu của Pháp."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân chủ yếu dẫn đến sự thất bại của phong trào Cần Vương là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Thiếu vũ khí hiện đại.",
+        "Pháp quá mạnh.",
+        "Thiếu một giai cấp tiên tiến lãnh đạo và đường lối chính trị đúng đắn.",
+        "Vua Hàm Nghi bị bắt quá sớm."
+      ],
+      "dap_an_dung": "Thiếu một giai cấp tiên tiến lãnh đạo và đường lối chính trị đúng đắn."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Tính chất của phong trào Cần Vương là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Phong trào yêu nước theo khuynh hướng dân chủ tư sản.",
+        "Phong trào yêu nước theo khuynh hướng vô sản.",
+        "Phong trào yêu nước chống Pháp đứng trên lập trường phong kiến.",
+        "Phong trào nông dân tự phát."
+      ],
+      "dap_an_dung": "Phong trào yêu nước chống Pháp đứng trên lập trường phong kiến."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Thất bại của phong trào Cần Vương minh chứng điều gì?",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        "Sức mạnh vô địch của quân Pháp.",
+        "Sự bất lực của hệ tư tưởng phong kiến trước nhiệm vụ cứu nước.",
+        "Nhân dân ta không còn yêu nước.",
+        "Cần phải cầu viện sự giúp đỡ từ bên ngoài."
+      ],
+      "dap_an_dung": "Sự bất lực của hệ tư tưởng phong kiến trước nhiệm vụ cứu nước."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Yên Thế (1884 - 1913) nổ ra tại đâu?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Yên Thế (Bắc Giang).",
+        "Yên Thế (Hưng Yên).",
+        "Yên Thế (Thanh Hóa).",
+        "Yên Thế (Lạng Sơn)."
+      ],
+      "dap_an_dung": "Yên Thế (Bắc Giang)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lãnh đạo uy tín nhất của khởi nghĩa Yên Thế là ai?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Đề Nắm.",
+        "Đề Thám (Hoàng Hoa Thám).",
+        "Cai Kinh.",
+        "Đốc Ngữ."
+      ],
+      "dap_an_dung": "Đề Thám (Hoàng Hoa Thám)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Mục tiêu chủ yếu của cuộc khởi nghĩa Yên Thế là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Khôi phục chế độ phong kiến nhà Nguyễn.",
+        "Bảo vệ cuộc sống, giữ đất giữ làng của nông dân tự do.",
+        "Thành lập một quốc gia riêng biệt.",
+        "Hưởng ứng chiếu Cần Vương."
+      ],
+      "dap_an_dung": "Bảo vệ cuộc sống, giữ đất giữ làng của nông dân tự do."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm khác biệt cơ bản của khởi nghĩa Yên Thế so với phong trào Cần Vương là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Là phong trào nông dân tự phát, không chịu sự chi phối của tư tưởng Cần Vương.",
+        "Có quy mô rộng lớn hơn.",
+        "Kéo dài thời gian hơn.",
+        "Sử dụng vũ khí hiện đại hơn."
+      ],
+      "dap_an_dung": "Là phong trào nông dân tự phát, không chịu sự chi phối của tư tưởng Cần Vương."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Để bảo toàn lực lượng, Hoàng Hoa Thám đã từng hai lần làm gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Xin hàng quân Pháp.",
+        "Giảng hòa với thực dân Pháp.",
+        "Rút quân sang Trung Quốc.",
+        "Giải tán nghĩa quân."
+      ],
+      "dap_an_dung": "Giảng hòa với thực dân Pháp."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Trong thời gian hòa hoãn (1897-1909), căn cứ Yên Thế đã trở thành nơi tụ hội của những ai?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Các nhà buôn bán vũ khí.",
+        "Những nhà yêu nước nổi tiếng như Phan Bội Châu, Phan Châu Trinh.",
+        "Các quan lại triều đình Huế.",
+        "Binh lính Pháp đào ngũ."
+      ],
+      "dap_an_dung": "Những nhà yêu nước nổi tiếng như Phan Bội Châu, Phan Châu Trinh."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Nguyên nhân thất bại của khởi nghĩa Yên Thế là gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Bó hẹp trong một địa phương, dễ bị cô lập.",
+        "Chưa có sự liên kết chặt chẽ với các phong trào khác.",
+        "Pháp tập trung lực lượng đàn áp, mua chuộc.",
+        "Tất cả các nguyên nhân trên."
+      ],
+      "dap_an_dung": "Tất cả các nguyên nhân trên."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Khởi nghĩa Yên Thế được xem là cuộc đối đầu giữa ai với ai?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Giữa triều đình nhà Nguyễn với thực dân Pháp.",
+        "Giữa 'Hùm thiêng Yên Thế' và quân đội viễn chinh Pháp.",
+        "Giữa giai cấp tư sản và thực dân Pháp.",
+        "Giữa quân đội Trung Quốc và Pháp."
+      ],
+      "dap_an_dung": "Giữa 'Hùm thiêng Yên Thế' và quân đội viễn chinh Pháp."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Cụm từ 'Hùm thiêng Yên Thế' dùng để chỉ nhân vật nào?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Hoàng Hoa Thám.",
+        "Lương Văn Nắm.",
+        "Cả Trọng.",
+        "Ba Biều."
+      ],
+      "dap_an_dung": "Hoàng Hoa Thám."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Sự kiện nào đánh dấu phong trào Cần Vương chấm dứt hoàn toàn?",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        "Vua Hàm Nghi bị bắt (1888).",
+        "Phan Đình Phùng hy sinh, khởi nghĩa Hương Khê tan rã (1896).",
+        "Hoàng Hoa Thám bị sát hại (1913).",
+        "Khởi nghĩa Ba Đình thất bại (1887)."
+      ],
+      "dap_an_dung": "Phan Đình Phùng hy sinh, khởi nghĩa Hương Khê tan rã (1896)."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Điểm chung về kết cục của các phong trào yêu nước cuối thế kỉ XIX là gì?",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        "Đều giành được thắng lợi bước đầu.",
+        "Đều buộc Pháp phải rút quân.",
+        "Đều bị thất bại.",
+        "Đều chuyển sang giai đoạn đấu tranh chính trị."
+      ],
+      "dap_an_dung": "Đều bị thất bại."
+    },
+    {
+      "loai": 1,
+      "noi_dung": "Lịch sử Việt Nam từ năm 1858 đến cuối thế kỉ XIX là lịch sử của quá trình gì?",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        "Quá trình hiện đại hóa đất nước.",
+        "Quá trình đấu tranh vũ trang chống thực dân Pháp xâm lược và bình định.",
+        "Quá trình mở cửa hội nhập quốc tế.",
+        "Quá trình sụp đổ của chế độ phong kiến."
+      ],
+      "dap_an_dung": "Quá trình đấu tranh vũ trang chống thực dân Pháp xâm lược và bình định."
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Đánh giá về vai trò của Tôn Thất Thuyết trong phong trào Cần Vương:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Ông là người chủ động tấn công quân Pháp tại kinh thành Huế.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông đã thay mặt vua Hàm Nghi xuống chiếu Cần Vương.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông trực tiếp lãnh đạo cuộc khởi nghĩa Hương Khê đến thắng lợi cuối cùng.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Hành động của ông thể hiện tinh thần yêu nước, chống Pháp kiên quyết.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về đặc điểm của khởi nghĩa Hương Khê:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Là cuộc khởi nghĩa có quy mô rộng lớn nhất, tổ chức chặt chẽ nhất trong phong trào Cần Vương.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nghĩa quân chia địa bàn thành 15 quân thứ để dễ chỉ huy.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Vũ khí của nghĩa quân hoàn toàn thô sơ, chỉ có gậy gộc, giáo mác.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Sự thất bại của khởi nghĩa Hương Khê đánh dấu sự kết thúc của phong trào Cần Vương.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "So sánh khởi nghĩa Ba Đình và Bãi Sậy:",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Ba Đình dựa vào công sự kiên cố để cố thủ (địa thế 'chiếc rọ').",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Bãi Sậy sử dụng chiến tranh du kích, linh hoạt ở vùng đồng bằng.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cả hai đều diễn ra ở vùng núi hiểm trở.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Khởi nghĩa Ba Đình bị Pháp dùng hỏa công và bao vây tiêu diệt.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về tính chất của khởi nghĩa Yên Thế:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Đây là phong trào tự vệ của nông dân vùng núi Bắc Giang.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Mục tiêu là khôi phục ngai vàng cho nhà Nguyễn.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Cuộc khởi nghĩa kéo dài bền bỉ gần 30 năm (1884-1913).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Phong trào có sự liên hệ với các sĩ phu yêu nước như Phan Bội Châu.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về vua Hàm Nghi:",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Là vị vua trẻ tuổi có tinh thần yêu nước, chống Pháp.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đã chấp nhận đầu hàng Pháp để giữ ngai vàng.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Sau khi bị bắt, ông bị lưu đày sang An-giê-ri (Châu Phi).",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông là người trực tiếp soạn thảo Chiếu Cần Vương.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về nguyên nhân thất bại chung của phong trào chống Pháp cuối thế kỉ XIX:",
+      "muc_do": "Vận dụng",
+      "phuong_an": [
+        {
+          "menh_de": "Thiếu đường lối cứu nước đúng đắn phù hợp với thời đại mới.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Lực lượng kháng chiến còn tản mạn, thiếu sự liên kết thống nhất.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Nhân dân không còn ủng hộ các cuộc khởi nghĩa.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Hạn chế về mặt giai cấp lãnh đạo (văn thân, sĩ phu phong kiến hoặc nông dân tự phát).",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về Hoàng Hoa Thám (Đề Thám):",
+      "muc_do": "Nhận biết",
+      "phuong_an": [
+        {
+          "menh_de": "Ông xuất thân từ gia đình nông dân nghèo.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Ông là thủ lĩnh tối cao của phong trào Cần Vương.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Ông nổi tiếng với tài cầm quân du kích, am hiểu địa hình Yên Thế.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Cái chết của ông năm 1913 đánh dấu sự chấm dứt của phong trào Yên Thế.",
+          "tra_loi": true
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Về ý nghĩa của phong trào Cần Vương:",
+      "muc_do": "Thông hiểu",
+      "phuong_an": [
+        {
+          "menh_de": "Là đỉnh cao của cuộc đấu tranh vũ trang chống Pháp cuối thế kỉ XIX.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đã làm chậm quá trình bình định của thực dân Pháp.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Để lại nhiều bài học kinh nghiệm về chiến tranh du kích, xây dựng căn cứ.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Đã giải phóng được toàn bộ miền Trung khỏi ách thống trị của Pháp.",
+          "tra_loi": false
+        }
+      ]
+    },
+    {
+      "loai": 2,
+      "noi_dung": "Tổng kết về Bài 8 (Khởi nghĩa và chiến tranh giải phóng):",
+      "muc_do": "Vận dụng cao",
+      "phuong_an": [
+        {
+          "menh_de": "Xuyên suốt lịch sử là truyền thống yêu nước, chống ngoại xâm bền bỉ của dân tộc.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Các cuộc khởi nghĩa thất bại đều do thiếu vũ khí, không phải do đường lối.",
+          "tra_loi": false
+        },
+        {
+          "menh_de": "Từ thế kỉ X đến XIX, các cuộc chiến tranh giải phóng đã góp phần bảo vệ và khẳng định độc lập chủ quyền.",
+          "tra_loi": true
+        },
+        {
+          "menh_de": "Bài học lớn nhất là phải dựa vào sức dân, phát huy khối đại đoàn kết dân tộc.",
+          "tra_loi": true
+        }
+      ]
+    }
+  ]
+}
